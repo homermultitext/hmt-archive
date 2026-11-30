@@ -415,6 +415,7 @@ urn:cts:greekLit:tlg5026.msAim.hmt:1.939|urn:cite2:hmt:vaimg.2017a:VA018VN_0520@
 urn:cts:greekLit:tlg5026.msAim.hmt:1.940|urn:cite2:hmt:vaimg.2017a:VA018VN_0520@0.45504790,0.48630705,0.06300663,0.03015214|urn:cite2:hmt:msA.v1:18v
 urn:cts:greekLit:tlg5026.msAim.hmt:1.941|urn:cite2:hmt:vaimg.2017a:VA018VN_0520@0.45394252,0.67607192,0.06226971,0.03042877|urn:cite2:hmt:msA.v1:18v
 urn:cts:greekLit:tlg5026.msAim.hmt:1.999|urn:cite2:hmt:vaimg.2017a:VA019RN_0020@0.51510685,0.20829876,0.05379514,0.03955740|urn:cite2:hmt:msA.v1:19r
+urn:cts:greekLit:tlg5026.msAim.hmt:1.1000|urn:cite2:hmt:vaimg.2017a:VA019RN_0020@0.4926,0.4676,0.0634,0.0191|urn:cite2:hmt:msA.v1:19r
 urn:cts:greekLit:tlg5026.msAim.hmt:1.1001|urn:cite2:hmt:vaimg.2017a:VA019RN_0020@0.51400147,0.63125864,0.03463522,0.03762102|urn:cite2:hmt:msA.v1:19r
 urn:cts:greekLit:tlg5026.msAim.hmt:1.1042|urn:cite2:hmt:vaimg.2017a:VA019VN_0521@0.45725866,0.52143845,0.06779661,0.06141079|urn:cite2:hmt:msA.v1:19v
 urn:cts:greekLit:tlg5026.msAim.hmt:1.1072|urn:cite2:hmt:vaimg.2017a:VA020RN_0021@0.52247605,0.25421853,0.05747973,0.02517289|urn:cite2:hmt:msA.v1:20r
@@ -501,6 +502,7 @@ urn:cts:greekLit:tlg5026.msAint.hmt:1.942|urn:cite2:hmt:vaimg.2017a:VA018VN_0520
 urn:cts:greekLit:tlg5026.msAint.hmt:1.943|urn:cite2:hmt:vaimg.2017a:VA018VN_0520@0.8694,0.6541,0.0351,0.0405|urn:cite2:hmt:msA.v1:18v
 
 
+urn:cts:greekLit:tlg5026.msAint.hmt:1.1002|urn:cite2:hmt:vaimg.2017a:VA019RN_0020@0.1091,0.2864,0.0516,0.0303|urn:cite2:hmt:msA.v1:19r
 urn:cts:greekLit:tlg5026.msAint.hmt:1.1003|urn:cite2:hmt:vaimg.2017a:VA019RN_0020@0.09837878,0.42793914,0.05674282,0.03181189|urn:cite2:hmt:msA.v1:19r
 urn:cts:greekLit:tlg5026.msAint.hmt:1.1076|urn:cite2:hmt:vaimg.2017a:VA020RN_0021@0.10280029,0.19446750,0.06226971,0.04674965|urn:cite2:hmt:msA.v1:20r
 urn:cts:greekLit:tlg5026.msAint.hmt:1.1078|urn:cite2:hmt:vaimg.2017a:VA020RN_0021@0.11938099,0.63872752,0.04716286,0.03872752|urn:cite2:hmt:msA.v1:20r
@@ -839,6 +841,18 @@ urn:cts:greekLit:tlg5026.msAil.hmt:1.1016|urn:cite2:hmt:vaimg.2017a:VA019RN_0020
 urn:cts:greekLit:tlg5026.msAil.hmt:1.1017|urn:cite2:hmt:vaimg.2017a:VA019RN_0020@0.48047163,0.41272476,0.04126750,0.01521438|urn:cite2:hmt:msA.v1:19r
 urn:cts:greekLit:tlg5026.msAil.hmt:1.1018|urn:cite2:hmt:vaimg.2017a:VA019RN_0020@0.26823876,0.43264177,0.06927045,0.01106501|urn:cite2:hmt:msA.v1:19r
 urn:cts:greekLit:tlg5026.msAil.hmt:1.1019|urn:cite2:hmt:vaimg.2017a:VA019RN_0020@0.18238762,0.45089903,0.03463522,0.01051176|urn:cite2:hmt:msA.v1:19r
+urn:cts:greekLit:tlg5026.msAil.hmt:1.1020|urn:cite2:hmt:vaimg.2017a:VA019RN_0020@0.2451,0.4519,0.0287,0.0086|urn:cite2:hmt:msA.v1:19r
+urn:cts:greekLit:tlg5026.msAil.hmt:1.1021|urn:cite2:hmt:vaimg.2017a:VA019RN_0020@0.4354,0.4521,0.0202,0.0083|urn:cite2:hmt:msA.v1:19r
+urn:cts:greekLit:tlg5026.msAil.hmt:1.1022|urn:cite2:hmt:vaimg.2017a:VA019RN_0020@0.1798,0.4701,0.0506,0.0079|urn:cite2:hmt:msA.v1:19r
+urn:cts:greekLit:tlg5026.msAil.hmt:1.1023|urn:cite2:hmt:vaimg.2017a:VA019RN_0020@0.2775,0.4878,0.0604,0.0105|urn:cite2:hmt:msA.v1:19r
+urn:cts:greekLit:tlg5026.msAil.hmt:1.1024|urn:cite2:hmt:vaimg.2017a:VA019RN_0020@0.3028,0.5062,0.0668,0.0111|urn:cite2:hmt:msA.v1:19r
+urn:cts:greekLit:tlg5026.msAil.hmt:1.1025|urn:cite2:hmt:vaimg.2017a:VA019RN_0020@0.1470,0.6038,0.0575,0.0102|urn:cite2:hmt:msA.v1:19r
+
+
+
+
+
+
 urn:cts:greekLit:tlg5026.msAil.hmt:1.1043|urn:cite2:hmt:vaimg.2017a:VA019VN_0521@0.55232130,0.30456432,0.04053058,0.01023513|urn:cite2:hmt:msA.v1:19v
 urn:cts:greekLit:tlg5026.msAil.hmt:1.1044|urn:cite2:hmt:vaimg.2017a:VA019VN_0521@0.63817244,0.32448133,0.07148121,0.01106501|urn:cite2:hmt:msA.v1:19v
 urn:cts:greekLit:tlg5026.msAil.hmt:1.1045|urn:cite2:hmt:vaimg.2017a:VA019VN_0521@0.55158438,0.49654219,0.06484893,0.00857538|urn:cite2:hmt:msA.v1:19v
