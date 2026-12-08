@@ -16,6 +16,8 @@ This block provides a few punctuation characters.
 | U+002C | comma |
 | U+002E | full stop |
 | U+003A | colon = Greek high dot |
+| U+005E | circumflex = breve |
+| U+005F | underscore = macron |
 
 
 
@@ -29,6 +31,7 @@ This block provides the Greek question mark, and basic alphabetic characters. HM
 | Code point(s) | Notes |
 | --- | --- | 
 | U+037E | Greek question mark. NB: this is *not* Latin semicolon. |
+| U+0386, U+0388-U+038A, U+03C, U+03E, U+03F | |
 | U+0390 - U+03A1 |  |
 | U+03A3 - U+3CE |  |
 
@@ -85,6 +88,4 @@ Precomposed Greek vowels with accent, breathing, and iota subscript combinations
 
 ???
 
-Quantity markers? macron, breve
-
-Floating diaeresis
+Quantity markers? breve
