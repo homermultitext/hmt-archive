@@ -1,0 +1,90 @@
+---
+title: "Valid code points in Greek editions"
+---
+
+Summarized by Unicode block:
+
+## Basic Latin
+
+This block provides a few punctuation characters.
+
+| Code point(s) | Notes |
+| --- | --- | 
+| U+0020 | space |
+| U+0027 | apostrophe = Greek elision |
+|U+002B| plus sign = "floating" diaeresis. *Scholia only*|
+| U+002C | comma |
+| U+002E | full stop |
+| U+003A | colon = Greek high dot |
+| U+005E | circumflex = breve *Scholia only*|
+| U+005F | underscore = macron *Scholia only* |
+
+
+## Latin-1 Supplement 
+
+| Code point(s) | Notes |
+| --- | --- | 
+| U+00B6 | pilcrow = paragraph break (used in Proclus *Chrestomathy*) |
+
+
+## Greek and Coptic
+
+This block provides the Greek question mark, and basic alphabetic characters. HMT editions accept the precomposed vowel characters with Modern Greek *tonos*.
+
+
+| Code point(s) | Notes |
+| --- | --- | 
+| U+037E | Greek question mark. NB: this is *not* Latin semicolon. |
+| U+0386, U+0388-U+038A, U+03C, U+03E, U+03F | |
+| U+0390 - U+03A1 |  |
+| U+03A3 - U+3CE |  |
+
+
+## Greek Extended
+
+Precomposed Greek vowels with accent, breathing, and iota subscript combinations not present in Modern Greek.
+
+
+| Code point(s) | Notes |
+| --- | --- | 
+| U+1F00-U+1F15 | |
+| U+1F18-U+1F1D | |
+| U+1F20-U+1F45  | |
+| U+1F48-U+1F4D  | |
+| U+1F50-U+1F57  | |
+| U+1F59, U+1F5B, U+1F5D | |
+| U+1F5F-U+1F7D | |
+| U+1F80-U+1FB4 | |
+| U+1FB6-U+1FBC | |
+| U+1FC2-U+1FC4 | |
+| U+1FC6-U+1FCC | |
+| U+1FD2-U+1FD3 | |
+| U+1FD6-U+1FDB | |
+| U+1FE2-U+1FEC | |
+| U+1FF2-U+1FF4 | |
+| U+1FF6-U+1FFC | |
+
+
+## General Punctuation
+
+
+| Code point(s) | Notes |
+| --- | --- | 
+| U+2021 | Double dagger *Scholia only* |
+| U+2051 | Double asterisks = end of scholion marker *Scholia only* |
+
+
+
+## Supplemental Punctuation
+
+
+| Code point(s) | Notes |
+| --- | --- | 
+| U+2E0C| Omission bracket. NB: this is *not* equivalent to "grave accent" (back tick) U+0060. |
+
+## Miscellaneous Symbols
+
+
+| Code point(s) | Notes |
+| --- | --- | 
+| U+263E-U+2653 | Astrological symbols *Scholia only* |

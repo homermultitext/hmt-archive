@@ -2,6 +2,7 @@
 
 ## Notes on published releases of HMT archival data
 
+- **2026g**: Switches to new build system using `archive.html` from the `neelsmith/hmt-apps` repository. Improved management of character set distinguishing characters accepted in normalized and diplomatic versions of texts.
 - **2026f**: Add subrefences extensions to named entity indexing. Quote `waw` literals in backticks.
 - **2026e**: Manual corrections to editions of VA book 23.
 - **2026d**: Manual corrections to *scholia* indexing in VA book 1.

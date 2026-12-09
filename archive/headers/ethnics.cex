@@ -1,0 +1,9 @@
+#!datamodels
+Collection|Model|Label|Description
+urn:cite2:hmt:ethnicgroupindex.v1:all|urn:cite2:cite:datamodels.v1:namedentityindexmodel|Index of text passages to occurrences of names of ethnic groups
+
+
+#!citerelationset
+urn|urn:cite2:hmt:ethnicgroupindex.v1:all
+label|Index of text passages to occurrences of names of ethnic groups
+passage|ethnic

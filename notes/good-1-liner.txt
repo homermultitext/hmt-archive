@@ -1,0 +1,3 @@
+One-liner to get ctsdata from a release:
+
+awk '/^#!/ { p = ($0 == "#!ctsdata"); if (p && !h) { print; h = 1 } next } p' currentrelease.cex > ctsdata.cex
