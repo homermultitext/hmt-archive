@@ -27,3 +27,9 @@ urn:cite2:cite:datamodels.v1:commentarymodel|Commentary|Model text passages comm
 urn:cite2:cite:datamodels.v1:textonpagemodel|Indexed text index model|Association of citable passages of text with pages in a manuscript.
 
 urn:cite2:cite:datamodels.v1:illustrationmodel|Illustration|Model images illustrating a citable object.
+
+
+// Declaration of the DSE relation set (see the HMT release, `urn:cite2:hmt:hmtdse.v1:all`).
+#!datamodels
+Collection|Model|Label|Description
+urn:cite2:hmt:hmtdse.v1:all|urn:cite2:cite:datamodels.v1:dsemodel|Passage of text in a digital scholarly edition|Relations of text, manuscript page and documentary image for all edited texts

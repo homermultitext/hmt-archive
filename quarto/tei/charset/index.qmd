@@ -12,15 +12,19 @@ This block provides a few punctuation characters.
 | --- | --- | 
 | U+0020 | space |
 | U+0027 | apostrophe = Greek elision |
-|U+002B| plus sign = "floating" diaeresis|
+|U+002B| plus sign = "floating" diaeresis. *Scholia only*|
 | U+002C | comma |
 | U+002E | full stop |
 | U+003A | colon = Greek high dot |
-| U+005E | circumflex = breve |
-| U+005F | underscore = macron |
+| U+005E | circumflex = breve *Scholia only*|
+| U+005F | underscore = macron *Scholia only* |
 
 
+## Latin-1 Supplement 
 
+| Code point(s) | Notes |
+| --- | --- | 
+| U+00B6 | pilcrow = paragraph break (used in Proclus *Chrestomathy*) |
 
 
 ## Greek and Coptic
@@ -66,8 +70,8 @@ Precomposed Greek vowels with accent, breathing, and iota subscript combinations
 
 | Code point(s) | Notes |
 | --- | --- | 
-| U+2021 | Double dagger |
-| U+2051 | Double asterisks = end of scholion marker |
+| U+2021 | Double dagger *Scholia only* |
+| U+2051 | Double asterisks = end of scholion marker *Scholia only* |
 
 
 
@@ -76,16 +80,11 @@ Precomposed Greek vowels with accent, breathing, and iota subscript combinations
 
 | Code point(s) | Notes |
 | --- | --- | 
-| U+2E0C| Omission bracket. NB: this is *not* equivalent to "grave accent" (back tick) U+0060.|
+| U+2E0C| Omission bracket. NB: this is *not* equivalent to "grave accent" (back tick) U+0060. |
 
 ## Miscellaneous Symbols
 
 
 | Code point(s) | Notes |
 | --- | --- | 
-| U+263E-U+2653 | Astrological symbols |
-
-
-???
-
-Quantity markers? breve
+| U+263E-U+2653 | Astrological symbols *Scholia only* |
