@@ -1,0 +1,29 @@
+#!datamodels
+Collection|Model|Label|Description
+urn:cite2:hmt:msA-scansion.v1:|urn:cite2:hmt:datamodels.v1:scansion|Model of a scanned hexameter|Scanned hexameters in the Venetus A Iliad
+
+#!citecollections
+URN|Description|Labelling property|Ordering property|License
+urn:cite2:hmt:msA-scansion.v1:|Scansion of Venetus A Iliad|urn:cite2:hmt:msA-scansion.v1.text:||CC-attribution-share-alike
+
+#!citeproperties
+Property|Label|Type|Authority list
+urn:cite2:hmt:msA-scansion.v1.urn:|Scansion record|string|
+urn:cite2:hmt:msA-scansion.v1.accepted:|Validated|boolean|
+urn:cite2:hmt:msA-scansion.v1.texturn:|Text passage|string|
+urn:cite2:hmt:msA-scansion.v1.result:|Result count|string|
+urn:cite2:hmt:msA-scansion.v1.status:|Status|string|
+urn:cite2:hmt:msA-scansion.v1.text:|Text|string|
+urn:cite2:hmt:msA-scansion.v1.foot1:|Foot 1 scansion|string|--, -uu
+urn:cite2:hmt:msA-scansion.v1.foot2:|Foot 2 scansion|string|--, -uu
+urn:cite2:hmt:msA-scansion.v1.foot3:|Foot 3 scansion|string|--, -uu
+urn:cite2:hmt:msA-scansion.v1.foot4:|Foot 4 scansion|string|--, -uu
+urn:cite2:hmt:msA-scansion.v1.foot5:|Foot 5 scansion|string|--, -uu
+urn:cite2:hmt:msA-scansion.v1.foot6:|Foot 6 scansion|string|-x
+urn:cite2:hmt:msA-scansion.v1.syll1:|Foot 1 syllables|string|
+urn:cite2:hmt:msA-scansion.v1.syll2:|Foot 2 syllables|string|
+urn:cite2:hmt:msA-scansion.v1.syll3:|Foot 3 syllables|string|
+urn:cite2:hmt:msA-scansion.v1.syll4:|Foot 4 syllables|string|
+urn:cite2:hmt:msA-scansion.v1.syll5:|Foot 5 syllables|string|
+urn:cite2:hmt:msA-scansion.v1.syll6:|Foot 6 syllables|string|
+urn:cite2:hmt:msA-scansion.v1.caesura:|Caesura|string|
