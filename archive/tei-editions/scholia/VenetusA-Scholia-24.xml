@@ -371,7 +371,7 @@
                             <p>παρα <persName n="urn:cite2:hmt:pers:pers21"><choice>
                                         <abbr>Ἀριστοφ</abbr>
                                         <expan>Ἀριστοφάνει</expan>
-                                    </choice></persName> καί τισι τῶν πολ¨ητικῶν <q>η οί κεχαρισμένα
+                                    </choice></persName> καί τισι τῶν πολ+ητικῶν <q>η οί κεχαρισμένα
                                     δῶρ' ονόμηνε</q> καὶ τάχα μᾶλλον οὕτως ἂν ἐχοι ἀθετεῖ γὰρ
                                     <persName n="urn:cite2:hmt:pers:pers16">Ἀρίσταρχος</persName>
                                 δια τὴν μαχλοσύνην τὸν στίχον ⁑</p>
@@ -1194,7 +1194,7 @@
                                     <ref type="urn">urn:cts:greekLit:tlg0012.tlg001:21.74</ref>
                                     <q>σὺ δ’ αίδε καί μ' ἐλέησον</q>
                                 </cit> καὶ τὰ τοιαῦτα πρώτης ὄντα συζυγίας τῶν περισπωμένων ἄλλης
-                                ἀναλογίας ε̈χεται ὡς ἐν ετέροις εἴρηται ⁑</p>
+                                ἀναλογίας ε+χεται ὡς ἐν ετέροις εἴρηται ⁑</p>
                         </div>
                     </div>
                     <!-- 315r -->
@@ -1563,7 +1563,7 @@
                                         <expan>Ἀριστάρχου</expan>
                                     </choice></persName>
                                 <q>ἦ ὀνόσασθ’</q> ἐμέμψασθε καὶ εξεφαυλίσαθε βούλεται δὲ λέγειν εμοὶ
-                                συλλυπησόμενοι καὶ οὐχι ἕκαστος ἱ̈διον κακὸν νομίζει τὴν <persName
+                                συλλυπησόμενοι καὶ οὐχι ἕκαστος ἱ+διον κακὸν νομίζει τὴν <persName
                                     n="urn:cite2:hmt:pers.v1:pers172">Ἕκτορος</persName> ἀπώλειαν ⁑</p>
                         </div>
                     </div>
@@ -2364,7 +2364,7 @@
                                     </choice></persName> τοὺς θεοὺς λέγων <cit>
                                     <ref type="urn" n="urn:cts:greekLit:tlg0012.tlg002:8.325"/>
                                     <q>θεοὶ δοτῆρες ἐάων</q>
-                                </cit> ἴ̈διον γὰρ θεῶν δῶρον τὸ αγαθόν: ζητοῦσι δὲ τινὲς ἀπο τούτων
+                                </cit> ἴ+διον γὰρ θεῶν δῶρον τὸ αγαθόν: ζητοῦσι δὲ τινὲς ἀπο τούτων
                                 τῶν επῶν πῶς <choice>
                                     <abbr>ἐνταυθ</abbr>
                                     <expan>ἐνταυθα</expan>
@@ -2729,7 +2729,7 @@
                         </div>
                         <div n="comment">
                             <p>ἀθετοῦνται ὅτι οὐκ ὀρθῶς ἕνεκα δώρων λέγει ἀπολελυκέναι τὸν νεκρόν
-                                ὑπo γὰρ τοῦ <persName n="urn:cite2:hmt:pers.v1:pers8">Διὸς</persName>
+                                ὑπο γὰρ τοῦ <persName n="urn:cite2:hmt:pers.v1:pers8">Διὸς</persName>
                                 ἠναγκάσθη ἐπεὶ οὐκ ἂν τὴν ὑπὲρ <persName
                                     n="urn:cite2:hmt:pers.v1:pers158"
                                         ><w><unclear>Π</unclear>ατρόκλου</w></persName> τιμωριαν
@@ -3651,7 +3651,7 @@
                             <p>urn:cts:greekLit:tlg0012.tlg001.msA:24.370</p>
                         </div>
                         <div n="comment">
-                            <p>γράφεται <q>κακoν</q></p>
+                            <p>γράφεται <q>κακον</q></p>
                         </div>
                     </div>
                     <div n="6" type="scholion">
@@ -4047,7 +4047,7 @@
                             <p/>
                         </div>
                         <div n="ref">
-                            <p>urn:cts:greekLit:tlg0012.tlg001.msA:24.318@ἐϋκλήϊ̄ς</p>
+                            <p>urn:cts:greekLit:tlg0012.tlg001.msA:24.318@ἐϋκλήϊ_ς</p>
                         </div>
                         <div n="comment">
                             <p>εύκλειστος</p>
