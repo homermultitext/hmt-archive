@@ -2,6 +2,7 @@
 
 ## Notes on published releases of HMT archival data
 
+- **2026j**: Adds bucolic diaeresis to scansion data.
 - **2026i**: Adds scansion data for VA *Iliad*.
 - **2026h**: Light valdiation primarily in *Iliad* 1 of Venetus A.
 - **2026g**: Switches to new build system using `archive.html` from the `neelsmith/hmt-apps` repository. Improved management of character set distinguishing characters accepted in normalized and diplomatic versions of texts.
