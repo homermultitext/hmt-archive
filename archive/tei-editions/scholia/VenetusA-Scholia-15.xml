@@ -469,7 +469,7 @@
                     </div>
                     <div n="21" type="scholion">
                         <div n="lemma">
-                            <p>ἴ̈στω νῦν τόδε <persName n="urn:cite2:hmt:pers.v1:pers43"
+                            <p>ἴ+στω νῦν τόδε <persName n="urn:cite2:hmt:pers.v1:pers43"
                                 >Γαῖα</persName></p>
                         </div>
                         <div n="ref">
@@ -482,7 +482,7 @@
                     </div>
                     <div n="22" type="scholion">
                         <div n="lemma">
-                            <p>μὴ δι εμὴν ἰ̈ότητα⁚</p>
+                            <p>μὴ δι εμὴν ἰ+ότητα⁚</p>
                         </div>
                         <div n="ref">
                             <p>urn:cts:greekLit:tlg0012.tlg001.msA:15.41</p>
@@ -500,7 +500,7 @@
                     </div>
                     <div n="23" type="scholion">
                         <div n="lemma">
-                            <p>μὴ δι εμὴν ἰ̈ότητα:</p>
+                            <p>μὴ δι εμὴν ἰ+ότητα:</p>
                         </div>
                         <div n="ref">
                             <p>urn:cts:greekLit:tlg0012.tlg001.msA:15.41</p>
@@ -841,7 +841,7 @@
                             <p>urn:cts:greekLit:tlg0012.tlg001.msA:15.116</p>
                         </div>
                         <div n="comment">
-                            <p>οὗτoς ἐστιν ὁ <sic>ἀλλοπροσάλλος</sic>, οἱ γὰρ ἀδικήσαντες αὐτὸν ἦσαν
+                            <p>οὗτος ἐστιν ὁ <sic>ἀλλοπροσάλλος</sic>, οἱ γὰρ ἀδικήσαντες αὐτὸν ἦσαν
                                 οἱ <rs type="ethnic" n="urn:cite2:hmt:place.r1:place6">Τρῶες</rs> οἱ
                                 κατάρξαντες τοῦ ἀδικήματος ⁑</p>
                         </div>
@@ -1079,7 +1079,7 @@
                                     <sic>ἶθι</sic>
                                     <corr>ἴθι</corr>
                                 </choice>
-                                <persName n="urn:cite2:hmt:pers.v1:pers282">Ι̂̈ρι</persName> ταχεῖα⁚</p>
+                                <persName n="urn:cite2:hmt:pers.v1:pers282">Ι̂+ρι</persName> ταχεῖα⁚</p>
                         </div>
                         <div n="ref">
                             <p>urn:cts:greekLit:tlg0012.tlg001.msA:15.X</p>
@@ -1087,7 +1087,7 @@
                         <div n="comment">
                             <p>εἴρηται ἐν τῇ <title><ref type="urn"
                                         n="urn:cts:greekLit:tlg0012:tlg001">Ω</ref></title> ὅτι
-                                ἀμφίβολoς ἐστιν ἡ μεταξὺ τούτων διάστασις: ἡ μεν γὰρ <choice>
+                                ἀμφίβολος ἐστιν ἡ μεταξὺ τούτων διάστασις: ἡ μεν γὰρ <choice>
                                     <sic>συνόθεια</sic>
                                     <corr>συνήθεια</corr>
                                 </choice> συνάπτει ὁ δε λόγος χωρίζει ⁑</p>
@@ -1122,7 +1122,7 @@
                             <p>urn:cts:greekLit:tlg0012.tlg001.msA:15.162</p>
                         </div>
                         <div n="comment">
-                            <p>τὸν δὲ ὀξυτονητέον ἔστι γὰρ νῦν ἡ <q>μο̄ι</q> ἐγκλιτικὴ καὶ ἀπόλυτος
+                            <p>τὸν δὲ ὀξυτονητέον ἔστι γὰρ νῦν ἡ <q>μο_ι</q> ἐγκλιτικὴ καὶ ἀπόλυτος
                                 ⁑</p>
                         </div>
                     </div>
@@ -1355,7 +1355,7 @@
                                         </choice></ref></title>. <cit>
                                     <ref type="urn">urn:cts:greekLit:tlg0012.tlg002:9.21</ref>
                                     <q><sic>ναῖετ'</sic> ἀνα δ' <placeName n="urn:cite2:hmt:place.r1:place63"
-                                            >Ἰ̈θάκην</placeName> εὐδείελον ἐν δ' όρος αὐτῆ</q>
+                                            >Ἰ+θάκην</placeName> εὐδείελον ἐν δ' όρος αὐτῆ</q>
                                 </cit> κεχώρηκε γὰρ τὸ ὄρος τῆς <placeName
                                     n="urn:cite2:hmt:place.r1:place63">Ἰθακης</placeName> οὐχ ὡς μη ὂν
                                 ἐπ αυτῆς καθάπερ καὶ τὸν <placeName n="urn:cite2:hmt:place.r1:place45"
@@ -1424,7 +1424,7 @@
                             <p>urn:cts:greekLit:tlg0012.tlg001.msA:15.199</p>
                         </div>
                         <div n="comment">
-                            <p>ἡ <rs type="waw">θέν</rs> νῦν ἀπόλυτός ἐστι καὶ <sic>ἐγκλη̈τικῇ</sic> δια τὸ <rs type="waw">οι</rs>
+                            <p>ἡ <rs type="waw">θέν</rs> νῦν ἀπόλυτός ἐστι καὶ <sic>ἐγκλη+τικῇ</sic> δια τὸ <rs type="waw">οι</rs>
                                 ἄρθρον ὀξυτονοῦμεν ⁑</p>
                         </div>
                     </div>
@@ -1490,7 +1490,7 @@
                         <div n="comment">
                             <p> ὅτι τοῦτο παρ' ἑαυτῆς προσέθηκεν ἡ <persName
                                     n="urn:cite2:hmt:pers.v1:pers282">Ι̂ρις</persName> καὶ τὰ ἐν τοῖς
-                                ἐπάνω οὖν οὐχ ὑπo <persName n="urn:cite2:hmt:pers.v1:pers8"
+                                ἐπάνω οὖν οὐχ ὑπο <persName n="urn:cite2:hmt:pers.v1:pers8"
                                     >Διὸς</persName> εἴρηται <cit>
                                     <ref type="urn">urn:cts:greekLit:tlg0012.tlg001:15.166</ref>
                                     <q>καὶ γενεὴ πρότερος</q>
@@ -2124,7 +2124,7 @@
                                 </choice>
                                 <placeName n="urn:cite2:hmt:place.r1:place2">Θεσσαλίας</placeName>,
                                 βαρυτόνως δὲ ἀναγνωστέον ὡς <q><placeName
-                                        n="urn:cite2:hmt:place.r1:place63">Ἱ̈θάκη</placeName></q> ὡς
+                                        n="urn:cite2:hmt:place.r1:place63">Ἱ+θάκη</placeName></q> ὡς
                                 πρὸς <choice>
                                     <abbr>αντιδιαστο</abbr>
                                     <expan>αντιδιαστολὴν</expan>
@@ -2656,7 +2656,7 @@
                             <p>urn:cts:greekLit:tlg0012.tlg001.msA:15.444</p>
                         </div>
                         <div n="comment">
-                            <p>προπαροξυτόνως τινὲς τὸν δεχόμενον ἰ̈ούς, <cit>
+                            <p>προπαροξυτόνως τινὲς τὸν δεχόμενον ἰ+ούς, <cit>
                                     <ref type="urn">urn:cts:greekLit:tlg0012.tlg001:3.354</ref>
                                     <q>ξεινοδόκον</q>
                                 </cit> δὲ τὸν ξενίχοντα παροξυτόνως. ἠ τὸν ξένους δοκεύοντα. καὶ
@@ -3518,13 +3518,13 @@
                     </div>
                     <div n="179" type="scholion">
                         <div n="lemma">
-                            <p>τοῖσι δ' ἀπ' oφθαλμῶν⁚</p>
+                            <p>τοῖσι δ' ἀπ' οφθαλμῶν⁚</p>
                         </div>
                         <div n="ref">
                             <p>urn:cts:greekLit:tlg0012.tlg001.msA:15.668</p>
                         </div>
                         <div n="comment">
-                            <p> ἀπo τούτου ἕως τοῦ <cit>
+                            <p> ἀπο τούτου ἕως τοῦ <cit>
                                     <ref type="urn">urn:cts:greekLit:tlg0012.tlg001.msA:15.673</ref>
                                     <q>ἡδ' ὅσσοι παρα νηυσὶν</q>
                                 </cit>, ἀθετοῦνται στίχοι <num value="6">ϝ</num>, ὅτι οὐ
@@ -3696,7 +3696,7 @@
                                 </choice>: <cit>
                                     <ref type="urn">urn:cts:greekLit:tlg0012.tlg002:1.395</ref>
                                     <q>πολλαὶ ἐν αμφιάλῳ <placeName n="urn:cite2:hmt:place.r1:place63"
-                                            >Ἰ̈θάκῃ</placeName></q>
+                                            >Ἰ+θάκῃ</placeName></q>
                                 </cit>, „<cit>
                                     <ref type="urn">urn:cts:greekLit:tlg0012.tlg001:2.697</ref>
                                     <q>ἀγχίαλον τ' <placeName n="urn:cite2:hmt:place.r1:place379"
@@ -5009,7 +5009,7 @@
                             <p/>
                         </div>
                         <div n="ref">
-                            <p>urn:cts:greekLit:tlg0012.tlg001.msA:15.103@ἰ̈άνθη</p>
+                            <p>urn:cts:greekLit:tlg0012.tlg001.msA:15.103@ἰ+άνθη</p>
                         </div>
                         <div n="comment">
                             <p>διεχύθη εὐφράνθη</p>
@@ -5509,7 +5509,7 @@
                                         <abbr>Ἀρισταρχ</abbr>
                                         <expan>Ἀρίσταρχος</expan>
                                     </choice></persName>
-                                <q><placeName n="urn:cite2:hmt:place.r1:place6">Ί̈λιον</placeName>
+                                <q><placeName n="urn:cite2:hmt:place.r1:place6">Ί+λιον</placeName>
                                     ἐκπέρσωσιν</q></p>
                         </div>
                     </div>
@@ -5874,7 +5874,7 @@
                         </div>
                         <div n="comment">
                             <p><persName n="urn:cite2:hmt:pers.v1:pers15"><choice>
-                                        <abbr>Ζηνoδ</abbr>
+                                        <abbr>Ζηνοδ</abbr>
                                         <expan>Ζηνόδοτος</expan>
                                     </choice></persName> δια τοῦ <rs type="waw">π</rs>
                                 <q>εἴπῃ</q> ⁑</p>

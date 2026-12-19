@@ -635,7 +635,7 @@
         <p>urn:cts:greekLit:tlg0012.tlg001.msA:16.120</p>
         </div>
         <div n="comment">
-        <p><choice><abbr>ουτ</abbr><expan>οὑτῶς</expan></choice> <persName n="urn:cite2:hmt:pers:pers16">Ἀρίσταρχος</persName> <q>κεῖρε</q> χωρὶς τοῦ <rs type="waw">ϊ</rs> Ϊακῶς ἔστι γὰρ <q>ἔκειρε</q>
+        <p><choice><abbr>ουτ</abbr><expan>οὑτῶς</expan></choice> <persName n="urn:cite2:hmt:pers:pers16">Ἀρίσταρχος</persName> <q>κεῖρε</q> χωρὶς τοῦ <rs type="waw">ϊ</rs> Ι+ακῶς ἔστι γὰρ <q>ἔκειρε</q>
         εἰς ἄπορον καθ ἵστη τὰ τῆς μάχης ὡς μηδὲν ἔχειν μήσασθαι ⁑</p>
         </div>
         </div>
@@ -2422,7 +2422,7 @@
         <p>urn:cts:greekLit:tlg0012.tlg001.msA:16.710</p>
         </div>
         <div n="comment">
-        <p>ὅτι <persName n="urn:cite2:hmt:pers:pers15">Ζηνόδοτος</persName>  γράφει τυτθὸν. ὁδε αὐτὸς στίχος καὶ ἐπι τοῦ <persName n="urn:cite2:hmt:pers:pers215">Διομήδους</persName> κεῖτᾱι καὶ εὐλόγως ἐκεῖ μὲν γράφεται <q>τυτθόν</q> συμπάρεστι γὰρ ἡ <persName n="urn:cite2:hmt:pers:pers67">Ἀθηνᾶ</persName> προτρεπομένη θεομαχεῖν ἐνθάδε δὲ πολλὸν. προεντέταλται γὰρ ὁ Ἀχιλλεύς <cit><ref type="urn">urn:cts:greekLit:tlg0012.tlg001:16.74</ref><q>μάλα τοῦ <choice><sic>γέ</sic><corr>γε</corr></choice> φιλεῖ ἑκάεργος <persName n="urn:cite2:hmt:pers:pers158">Ἀπόλλων</persName></q></cit> ⁑</p>
+        <p>ὅτι <persName n="urn:cite2:hmt:pers:pers15">Ζηνόδοτος</persName>  γράφει τυτθὸν. ὁδε αὐτὸς στίχος καὶ ἐπι τοῦ <persName n="urn:cite2:hmt:pers:pers215">Διομήδους</persName> κεῖτα_ι καὶ εὐλόγως ἐκεῖ μὲν γράφεται <q>τυτθόν</q> συμπάρεστι γὰρ ἡ <persName n="urn:cite2:hmt:pers:pers67">Ἀθηνᾶ</persName> προτρεπομένη θεομαχεῖν ἐνθάδε δὲ πολλὸν. προεντέταλται γὰρ ὁ Ἀχιλλεύς <cit><ref type="urn">urn:cts:greekLit:tlg0012.tlg001:16.74</ref><q>μάλα τοῦ <choice><sic>γέ</sic><corr>γε</corr></choice> φιλεῖ ἑκάεργος <persName n="urn:cite2:hmt:pers:pers158">Ἀπόλλων</persName></q></cit> ⁑</p>
         </div>
         </div>
         <div n="220r_2" type="scholion">

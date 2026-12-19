@@ -2,6 +2,7 @@
 
 ## Notes on published releases of HMT archival data
 
+- **2026k**: Extensive corrections in Unicode usage.
 - **2026j**: Adds bucolic diaeresis to scansion data.
 - **2026i**: Adds scansion data for VA *Iliad*.
 - **2026h**: Light valdiation primarily in *Iliad* 1 of Venetus A.
