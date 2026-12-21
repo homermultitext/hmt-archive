@@ -2,6 +2,8 @@
 
 ## Notes on published releases of HMT archival data
 
+
+- **2026m**: Adds unique Venetus A collections for simile markers and for page zones.
 - **2026l**: Correct truncated upload.
 - **2026k**: Extensive corrections in Unicode usage.
 - **2026j**: Adds bucolic diaeresis to scansion data.
