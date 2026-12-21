@@ -1,18 +1,4 @@
 
-#!citecollections
-URN|Description|Labelling property|Ordering property|License
-urn:cite2:hmt:similemarkers.v1:|Simile markers in the Venetus A manuscript|urn:cite2:hmt:similemarkers.v1.label:|urn:cite2:hmt:similemarkers.v1.number:|CC-attribution-share-alike
-
-#!citeproperties
-Property|Label|Type|Authority list
-urn:cite2:hmt:similemarkers.v1.urn:|Urn|Cite2Urn|
-urn:cite2:hmt:similemarkers.v1.number:|Number|Number|
-urn:cite2:hmt:similemarkers.v1.passage:|Passage|CtsUrn|
-urn:cite2:hmt:similemarkers.v1.label:|Label|String|
-urn:cite2:hmt:similemarkers.v1.imageroi:|Visual evidence|Cite2Urn|
-urn:cite2:hmt:similemarkers.v1.folio:|Folio|Cite2Urn|
-
-
 #!citedata
 urn|number|passage|label|imageroi|folio
 urn:cite2:hmt:similemarkers.v1:1|1|urn:cts:greekLit:tlg0012.tlg001.msA:2.87|bee simile|urn:cite2:hmt:vaimg.2017a:VA026RN_0027@0.81061164,0.23298284,0.01768607,0.01328168|urn:cite2:hmt:msA.v1:26r

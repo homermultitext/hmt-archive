@@ -1,0 +1,14 @@
+
+#!citecollections
+URN|Description|Labelling property|Ordering property|License
+urn:cite2:hmt:similemarkers.v1:|Simile markers in the Venetus A manuscript|urn:cite2:hmt:similemarkers.v1.label:|urn:cite2:hmt:similemarkers.v1.number:|CC-attribution-share-alike
+
+#!citeproperties
+Property|Label|Type|Authority list
+urn:cite2:hmt:similemarkers.v1.urn:|Urn|Cite2Urn|
+urn:cite2:hmt:similemarkers.v1.number:|Number|Number|
+urn:cite2:hmt:similemarkers.v1.passage:|Passage|CtsUrn|
+urn:cite2:hmt:similemarkers.v1.label:|Label|String|
+urn:cite2:hmt:similemarkers.v1.imageroi:|Visual evidence|Cite2Urn|
+urn:cite2:hmt:similemarkers.v1.folio:|Folio|Cite2Urn|
+
