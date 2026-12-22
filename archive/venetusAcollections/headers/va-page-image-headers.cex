@@ -1,0 +1,15 @@
+#!datamodels
+Collection|Model|Label|Description
+urn:cite2:hmt:pageroi.v1:|urn:cite2:hmt:pagezones.v1:|VA page zones|Page zones on photography of the Venetus A
+
+#!citecollections
+URN|Description|Labelling property|Ordering property|License
+urn:cite2:hmt:pageroi.v1:||urn:cite2:hmt:pageblocks-va.v1.Label:||CC-attribution-share-alike
+
+#!citeproperties
+Property|Label|Type|Authority list
+urn:cite2:hmt:pageblocks-va.v1.PageZone:|Page zone|string|
+urn:cite2:hmt:pageblocks-va.v1.Folio:|Page|string|
+urn:cite2:hmt:pageblocks-va.v1.ImageRoI:|ImageRoI|string|
+urn:cite2:hmt:pageblocks-va.v1.Notes:|Label|string|
+

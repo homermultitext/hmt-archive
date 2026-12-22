@@ -3,6 +3,7 @@
 ## Notes on published releases of HMT archival data
 
 
+- **2026n**: Corrected data for Venetus page zones on images for mise en page analysis.
 - **2026m**: Adds unique Venetus A collections for simile markers and for page zones.
 - **2026l**: Correct truncated upload.
 - **2026k**: Extensive corrections in Unicode usage.
