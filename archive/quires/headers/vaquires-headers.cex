@@ -1,0 +1,17 @@
+#!datamodels
+Collection|Model|Label|Description
+urn:cite2:hmt:vaquires.v1:|urn:cite2:hmt:quiremodel.v1:|Model of a quire analysis|Quire analysis of the Venetus A
+
+#!citecollections
+URN|Description|Labelling property|Ordering property|License
+urn:cite2:hmt:vaquires.v1:|Quire analysis of Venetus A|urn:cite2:hmt:vaquires.v1.sheet:|urn:cite2:hmt:vaquires.v1.sequence:|CC-attribution-share-alike
+
+#!citeproperties
+Property|Label|Type|Authority list
+urn:cite2:hmt:vaquires.v1.sheet:|ID in form quire.sheet|string|
+urn:cite2:hmt:vaquires.v1.gathertype:|Type of sheet|string|bifolio, folio
+urn:cite2:hmt:vaquires.v1.extrecto:|Exterior recto|string|
+urn:cite2:hmt:vaquires.v1.intverso:|Interior verso|string|
+urn:cite2:hmt:vaquires.v1.intrecto:|Interior recto|string|
+urn:cite2:hmt:vaquires.v1.extverso:|Exterior verso|string|
+urn:cite2:hmt:vaquires.v1.sequence:|Sequence|number|
