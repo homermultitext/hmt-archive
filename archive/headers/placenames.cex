@@ -6,4 +6,4 @@ urn:cite2:hmt:placenameindex.v1:all|urn:cite2:cite:datamodels.v1:namedentityinde
 #!citerelationset
 urn|urn:cite2:hmt:placenameindex.v1:all
 label|Index of text passages to occurrences of place names
-passage|place
+passage|name|type
