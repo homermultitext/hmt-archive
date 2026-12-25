@@ -1,0 +1,11 @@
+
+#!citecollections
+URN|Description|Labelling property|Ordering property|License
+urn:cite2:hmt:catships.v1:|Marginal annotations on Catalog of Ships|urn:cite2:hmt:catships.v1.Label:||CC-attribution-share-alike
+
+#!citeproperties
+Property|Label|Type|Authority list
+urn:cite2:hmt:catships.v1.Entry:|ID|string|
+urn:cite2:hmt:catships.v1.Label:|Reading|string|
+urn:cite2:hmt:catships.v1.AttachedTo:|Iliad line|string|
+urn:cite2:hmt:catships.v1.VisualEvidence:|Image|string|
