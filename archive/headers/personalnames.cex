@@ -6,4 +6,4 @@ urn:cite2:hmt:persnameindex.v1:all|urn:cite2:cite:datamodels.v1:namedentityindex
 #!citerelationset
 urn|urn:cite2:hmt:persnameindex.v1:all
 label|Index of text passages to occurrences of personal names
-passage|person
+passage|name|type
