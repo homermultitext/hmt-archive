@@ -1,0 +1,14 @@
+#!citecollections
+URN|Description|Labelling property|Ordering property|License
+urn:cite2:hmt:e3img.2017a:|Images of the Upsilon 1.1 manuscript (individual folios) from the Homer Multitext project|urn:cite2:hmt:e3img.2017a.caption:||CC-attribution-share-alike
+
+
+#!citeproperties
+Property|Label|Type|Authority list
+urn:cite2:hmt:e3img.2017a.urn:|URN|Cite2Urn|
+urn:cite2:hmt:e3img.2017a.caption:|Caption|String|
+urn:cite2:hmt:e3img.2017a.rights:|Rights|String|
+
+#!citedata
+urn|caption|rights
+urn:cite2:hmt:e3img.2017a:E3_001r|Escorial, codex Υ 1.1, folio 1 recto.|Creative Commons Attribution-Noncommercial-Share Alike 3.0 License.
