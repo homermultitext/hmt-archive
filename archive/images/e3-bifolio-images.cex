@@ -15,12 +15,6 @@ urn:cite2:hmt:e3bifolio.v1.urn:|URN|Cite2Urn|
 urn:cite2:hmt:e3bifolio.v1.caption:|Caption|String|
 urn:cite2:hmt:e3bifolio.v1.rights:|Rights|String|
 
-#!citeproperties
-Property|Label|Type|Authority list
-urn:cite2:hmt:e3img.2017a.urn:|URN|Cite2Urn|
-urn:cite2:hmt:e3img.2017a.caption:|Caption|String|
-urn:cite2:hmt:e3img.2017a.rights:|Rights|String|
-
 
 #!citedata
 urn|caption|rights
