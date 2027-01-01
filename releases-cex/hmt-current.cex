@@ -1,13 +1,13 @@
 // CEX representation of HMT archive.
-// - data release: 2026p
+// - data release: 2027a
 // - assembled by archive.html version 0.2.0
 
 #!cexversion
 3.0.2
 
 #!citelibrary
-name|Homer Multitext project, release 2026p
-urn|urn:cite2:hmt:publications.cex.2026p:all
+name|Homer Multitext project, release 2027a
+urn|urn:cite2:hmt:publications.cex.2027a:all
 license|Creative Commons Attribution, Non-Commercial 4.0 License <https://creativecommons.org/licenses/by-nc/4.0/>.
 
 namespace|hmt|http://www.homermultitext.org/citens/hmt
@@ -50,13 +50,6 @@ Collection|Model|Label|Description
 urn:cite2:hmt:hmtdse.v1:all|urn:cite2:cite:datamodels.v1:dsemodel|Passage of text in a digital scholarly edition|Relations of text, manuscript page and documentary image for all edited texts
 
 #!ctsdata
-urn:cts:greekLit:tlg7000.tlg001.msA.diplomatic:9.387.title|‡ Ἀδριανοῦ Καίσαρος εἰς τον Ἔκτορος ταφον:
-urn:cts:greekLit:tlg7000.tlg001.msA.diplomatic:9.387.1|Ἕκτορ Ἀρηύϊον αἷμα: κατα χθονὸς εἴποι ἀκούσε:
-urn:cts:greekLit:tlg7000.tlg001.msA.diplomatic:9.387.2|στῆθι καὶ ἄμπνευσον βαιὸν ὑπερ πατρίδος:
-urn:cts:greekLit:tlg7000.tlg001.msA.diplomatic:9.387.3|Ἴλιον οἰκεῖται κλεινὴ πόλις: ἄνδρας ἔχουσα
-urn:cts:greekLit:tlg7000.tlg001.msA.diplomatic:9.387.4|σοῦ μὲν ἀφαυροτέρους. ἀλλ' ἔτ' ἀρηϊφίλους:
-urn:cts:greekLit:tlg7000.tlg001.msA.diplomatic:9.387.5|Μυρμιδόνες δ' ἀπόλοντο: παρίστασο καὶ λέγ' Ἀχιλλεῖ
-urn:cts:greekLit:tlg7000.tlg001.msA.diplomatic:9.387.6|Θεσσαλίην κεῖσθαι πᾶσαν ὑπ' Αἰνεάδαις ⁑:
 urn:cts:greekLit:tlg7000.tlg001.msA.diplomatic:9.385.1|‡ ἄλφα λιτὰς Χρύσου. λοιμὸν στρατοῦ: ἔχθος ἀνάκτων ‡
 urn:cts:greekLit:tlg7000.tlg001.msA.diplomatic:9.385.2|‡ βῆτα δ' ὄνειρον ἔχει: ἀγορήν: καὶ νῆας ἀριθμεῖ:
 urn:cts:greekLit:tlg7000.tlg001.msA.diplomatic:9.385.3|γάμμα δ' ὰρ. ἀφ' Ἑλένης. οἴοις μόθος ἐστὶν ἀκοίταις:
@@ -81,6 +74,15 @@ urn:cts:greekLit:tlg7000.tlg001.msA.diplomatic:9.385.21|φῖ. κρατερῷ �
 urn:cts:greekLit:tlg7000.tlg001.msA.diplomatic:9.385.22|χῖ δ' άρα. τρις περι τεῖχος άγων. κτάνεν Ἕκτορ' Ἀχιλλεύς:
 urn:cts:greekLit:tlg7000.tlg001.msA.diplomatic:9.385.23|ψῖ. Δαναοῖσιν ἀγῶνα διδοὺς. ἐτέλεσσεν Ἀχιλλεύς:
 urn:cts:greekLit:tlg7000.tlg001.msA.diplomatic:9.385.24|ὦ Πριάμῳ νέκυν υἷα. λαβὼν γέρα δῶκεν Ἀχιλλεύς
+
+#!ctsdata
+urn:cts:greekLit:tlg7000.tlg001.msA.diplomatic:9.387.title|‡ Ἀδριανοῦ Καίσαρος εἰς τον Ἔκτορος ταφον:
+urn:cts:greekLit:tlg7000.tlg001.msA.diplomatic:9.387.1|Ἕκτορ Ἀρηύϊον αἷμα: κατα χθονὸς εἴποι ἀκούσε:
+urn:cts:greekLit:tlg7000.tlg001.msA.diplomatic:9.387.2|στῆθι καὶ ἄμπνευσον βαιὸν ὑπερ πατρίδος:
+urn:cts:greekLit:tlg7000.tlg001.msA.diplomatic:9.387.3|Ἴλιον οἰκεῖται κλεινὴ πόλις: ἄνδρας ἔχουσα
+urn:cts:greekLit:tlg7000.tlg001.msA.diplomatic:9.387.4|σοῦ μὲν ἀφαυροτέρους. ἀλλ' ἔτ' ἀρηϊφίλους:
+urn:cts:greekLit:tlg7000.tlg001.msA.diplomatic:9.387.5|Μυρμιδόνες δ' ἀπόλοντο: παρίστασο καὶ λέγ' Ἀχιλλεῖ
+urn:cts:greekLit:tlg7000.tlg001.msA.diplomatic:9.387.6|Θεσσαλίην κεῖσθαι πᾶσαν ὑπ' Αἰνεάδαις ⁑:
 
 #!ctsdata
 urn:cts:greekLit:tlg0012.tlg001.msA.diplomatic:1.title|ἰλιάδος ἄλφα
@@ -35131,13 +35133,6 @@ urn:cts:greekLit:tlg5026.e3.hmt.diplomatic:10.e3_132v_3.lemma|γ
 urn:cts:greekLit:tlg5026.e3.hmt.diplomatic:10.e3_132v_3.comment|ἄτας ἔφη τὰς ἐπὶ κακῶι ὑπωσχέσεις: ὡς ἀναγκασθεὶς δὲ καὶ δελεασθεὶς. καὶ τὴν φρενοβλαβειαν ἀυτοῦ ὑποτίθεται. ἔλεον θηρώμενος⁑
 
 #!ctsdata
-urn:cts:greekLit:tlg7000.tlg001.msA.normalized:9.387.title|‡ Ἀδριανοῦ Καίσαρος εἰς τον Ἔκτορος ταφον:
-urn:cts:greekLit:tlg7000.tlg001.msA.normalized:9.387.1|Ἕκτορ Ἀρηύϊον αἷμα: κατα χθονὸς εἴποι ἀκούσε:
-urn:cts:greekLit:tlg7000.tlg001.msA.normalized:9.387.2|στῆθι καὶ ἄμπνευσον βαιὸν ὑπερ πατρίδος:
-urn:cts:greekLit:tlg7000.tlg001.msA.normalized:9.387.3|Ἴλιον οἰκεῖται κλεινὴ πόλις: ἄνδρας ἔχουσα
-urn:cts:greekLit:tlg7000.tlg001.msA.normalized:9.387.4|σοῦ μὲν ἀφαυροτέρους. ἀλλ' ἔτ' ἀρηϊφίλους:
-urn:cts:greekLit:tlg7000.tlg001.msA.normalized:9.387.5|Μυρμιδόνες δ' ἀπόλοντο: παρίστασο καὶ λέγ' Ἀχιλλεῖ
-urn:cts:greekLit:tlg7000.tlg001.msA.normalized:9.387.6|Θεσσαλίην κεῖσθαι πᾶσαν ὑπ' Αἰνεάδαις ⁑:
 urn:cts:greekLit:tlg7000.tlg001.msA.normalized:9.385.1|‡ ἄλφα λιτὰς Χρύσου. λοιμὸν στρατοῦ: ἔχθος ἀνάκτων ‡
 urn:cts:greekLit:tlg7000.tlg001.msA.normalized:9.385.2|‡ βῆτα δ' ὄνειρον ἔχει: ἀγορήν: καὶ νῆας ἀριθμεῖ:
 urn:cts:greekLit:tlg7000.tlg001.msA.normalized:9.385.3|γάμμα δ' ὰρ. ἀφ' Ἑλένης. οἴοις μόθος ἐστὶν ἀκοίταις:
@@ -35162,6 +35157,15 @@ urn:cts:greekLit:tlg7000.tlg001.msA.normalized:9.385.21|φῖ. κρατερῷ �
 urn:cts:greekLit:tlg7000.tlg001.msA.normalized:9.385.22|χῖ δ' άρα. τρις περι τεῖχος άγων. κτάνεν Ἕκτορ' Ἀχιλλεύς:
 urn:cts:greekLit:tlg7000.tlg001.msA.normalized:9.385.23|ψῖ. Δαναοῖσιν ἀγῶνα διδοὺς. ἐτέλεσσεν Ἀχιλλεύς:
 urn:cts:greekLit:tlg7000.tlg001.msA.normalized:9.385.24|ὦ Πριάμῳ νέκυν υἷα. λαβὼν γέρα δῶκεν Ἀχιλλεύς
+
+#!ctsdata
+urn:cts:greekLit:tlg7000.tlg001.msA.normalized:9.387.title|‡ Ἀδριανοῦ Καίσαρος εἰς τον Ἔκτορος ταφον:
+urn:cts:greekLit:tlg7000.tlg001.msA.normalized:9.387.1|Ἕκτορ Ἀρηύϊον αἷμα: κατα χθονὸς εἴποι ἀκούσε:
+urn:cts:greekLit:tlg7000.tlg001.msA.normalized:9.387.2|στῆθι καὶ ἄμπνευσον βαιὸν ὑπερ πατρίδος:
+urn:cts:greekLit:tlg7000.tlg001.msA.normalized:9.387.3|Ἴλιον οἰκεῖται κλεινὴ πόλις: ἄνδρας ἔχουσα
+urn:cts:greekLit:tlg7000.tlg001.msA.normalized:9.387.4|σοῦ μὲν ἀφαυροτέρους. ἀλλ' ἔτ' ἀρηϊφίλους:
+urn:cts:greekLit:tlg7000.tlg001.msA.normalized:9.387.5|Μυρμιδόνες δ' ἀπόλοντο: παρίστασο καὶ λέγ' Ἀχιλλεῖ
+urn:cts:greekLit:tlg7000.tlg001.msA.normalized:9.387.6|Θεσσαλίην κεῖσθαι πᾶσαν ὑπ' Αἰνεάδαις ⁑:
 
 #!ctsdata
 urn:cts:greekLit:tlg0012.tlg001.msA.normalized:1.title|ἰλιάδος ἄλφα
@@ -70218,8 +70222,8 @@ urn:cts:greekLit:tlg0012.tlg001.msB:|book,line|Homeric poetry|Iliad|Venetus B (M
 urn:cts:greekLit:tlg0012.tlg001.e3:|book,line|Homeric poetry|Iliad|Escorial, Upsilon 1.1||true|grc
 
 // Non-Iliadic texts
-urn:cts:greekLit:tlg7000.tlg001.msA:|book, poem, line|The Greek Anthology|Selected poems|Poems in the Venetus A manuscript||true|grc
-
+urn:cts:greekLit:tlg7000.tlg001.msA:9.385|book, poem, line|The Greek Anthology|Summary of Iliad attributed to Stephanus of Byzantium|Venetus A manuscript||true|grc
+urn:cts:greekLit:tlg7000.tlg001.msA:9.387|book, poem, line|The Greek Anthology|Ode to Hector's Grave, by Hadrian|Venetus A manuscript||true|grc
 
 // Indexed but no online edition yet:
 urn:cts:greekLit:tlg0012.tlg001.e4:|book,line|Homeric poetry|Iliad|Escorial, Ω 1.12||false|grc
@@ -92077,6 +92081,7 @@ urn:cts:greekLit:tlg5026.msAil.hmt:9.677|urn:cite2:hmt:vaimg.2017a:VA125VN_0628@
 urn:cts:greekLit:tlg5026.msAil.hmt:9.678|urn:cite2:hmt:vaimg.2017a:VA125VN_0628@0.7447,0.6724,0.0941,0.0158|urn:cite2:hmt:msA.v1:125v
 urn:cts:greekLit:tlg5026.msAil.hmt:9.679|urn:cite2:hmt:vaimg.2017a:VA125VN_0628@0.7477,0.6927,0.0941,0.012|urn:cite2:hmt:msA.v1:125v
 urn:cts:greekLit:tlg5026.msA.hmt:10.1|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.1549,0.0848,0.6579,0.0369|urn:cite2:hmt:msA.v1:126r
+urn:cts:greekLit:tlg5026.msA.hmt:10.2|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.1794,0.1075,0.6380,0.0637|urn:cite2:hmt:msA.v1:126r
 urn:cts:greekLit:tlg5026.msA.hmt:10.3|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.6067,0.1633,0.2168,0.0575|urn:cite2:hmt:msA.v1:126r
 urn:cts:greekLit:tlg5026.msA.hmt:10.4|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.6086,0.2179,0.2102,0.0872|urn:cite2:hmt:msA.v1:126r
 urn:cts:greekLit:tlg5026.msA.hmt:10.5|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.6136,0.293,0.2102,0.0939|urn:cite2:hmt:msA.v1:126r
@@ -92086,23 +92091,40 @@ urn:cts:greekLit:tlg5026.msA.hmt:10.8|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.5
 urn:cts:greekLit:tlg5026.msA.hmt:10.9|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.5926,0.5537,0.2202,0.0841|urn:cite2:hmt:msA.v1:126r
 urn:cts:greekLit:tlg5026.msA.hmt:10.10|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.5986,0.6289,0.2162,0.0631|urn:cite2:hmt:msA.v1:126r
 urn:cts:greekLit:tlg5026.msA.hmt:10.11|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.1562,0.6773,0.6569,0.052|urn:cite2:hmt:msA.v1:126r
+urn:cts:greekLit:tlg5026.msA.hmt:10.12|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.1272,0.7147,0.6790,0.0376|urn:cite2:hmt:msA.v1:126r
 urn:cts:greekLit:tlg5026.msA.hmt:10.13|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.2551,0.7417,0.5405,0.0238|urn:cite2:hmt:msA.v1:126r
 urn:cts:greekLit:tlg5026.msA.hmt:10.14|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.1443,0.753,0.668,0.0339|urn:cite2:hmt:msA.v1:126r
 urn:cts:greekLit:tlg5026.msA.hmt:10.15|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.153,0.7704,0.6635,0.0276|urn:cite2:hmt:msA.v1:126r
 urn:cts:greekLit:tlg5026.msA.hmt:10.16|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.1513,0.7832,0.6685,0.0336|urn:cite2:hmt:msA.v1:126r
 urn:cts:greekLit:tlg5026.msA.hmt:10.17|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.1552,0.7964,0.6677,0.0503|urn:cite2:hmt:msA.v1:126r
-urn:cts:greekLit:tlg5026.msAim.hmt:10.34|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.5656,0.553,0.043,0.0413|urn:cite2:hmt:msA.v1:126r
+urn:cts:greekLit:tlg5026.msA.hmt:10.18|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.1518,0.8327,0.6803,0.0421|urn:cite2:hmt:msA.v1:126r
+urn:cts:greekLit:tlg5026.msAint.hmt:10.32|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.1146,0.2969,0.0669,0.0556|urn:cite2:hmt:msA.v1:126r
 urn:cts:greekLit:tlg5026.msAint.hmt:10.33|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.1031,0.4358,0.0821,0.0413|urn:cite2:hmt:msA.v1:126r
+urn:cts:greekLit:tlg5026.msAim.hmt:10.34|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.5656,0.553,0.043,0.0413|urn:cite2:hmt:msA.v1:126r
 urn:cts:greekLit:tlg5026.msAil.hmt:10.19|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.4715,0.1998,0.1121,0.0188|urn:cite2:hmt:msA.v1:126r
+urn:cts:greekLit:tlg5026.msAil.hmt:10.20|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.3871,0.2245,0.0214,0.0105|urn:cite2:hmt:msA.v1:126r
+urn:cts:greekLit:tlg5026.msAil.hmt:10.21|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.4817,0.2248,0.0573,0.0121|urn:cite2:hmt:msA.v1:126r
+urn:cts:greekLit:tlg5026.msAil.hmt:10.22|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.5631,0.2636,0.0448,0.0124|urn:cite2:hmt:msA.v1:126r
+urn:cts:greekLit:tlg5026.msAil.hmt:10.23|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.4704,0.3232,0.0371,0.0102|urn:cite2:hmt:msA.v1:126r
+urn:cts:greekLit:tlg5026.msAil.hmt:10.24|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.2548,0.3398,0.0092,0.0050|urn:cite2:hmt:msA.v1:126r
+urn:cts:greekLit:tlg5026.msAil.hmt:10.25|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.5307,0.3421,0.0693,0.0092|urn:cite2:hmt:msA.v1:126r
+urn:cts:greekLit:tlg5026.msAil.hmt:10.26|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.2069,0.3568,0.0671,0.0099|urn:cite2:hmt:msA.v1:126r
+urn:cts:greekLit:tlg5026.msAil.hmt:10.27|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.1933,0.3742,0.0767,0.0103|urn:cite2:hmt:msA.v1:126r
+urn:cts:greekLit:tlg5026.msAil.hmt:10.28|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.4457,0.4351,0.0553,0.0105|urn:cite2:hmt:msA.v1:126r
+urn:cts:greekLit:tlg5026.msAil.hmt:10.29|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.4093,0.4744,0.0512,0.0077|urn:cite2:hmt:msA.v1:126r
 urn:cts:greekLit:tlg5026.msAil.hmt:10.30|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.2382,0.4853,0.1021,0.0173|urn:cite2:hmt:msA.v1:126r
 urn:cts:greekLit:tlg5026.msAil.hmt:10.31|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.3083,0.5455,0.045,0.015|urn:cite2:hmt:msA.v1:126r
 urn:cts:greekLit:tlg5026.msAil.hmt:10.35|urn:cite2:hmt:vaimg.2017a:VA126RN_0298@0.3213,0.6198,0.2573,0.0188|urn:cite2:hmt:msA.v1:126r
+urn:cts:greekLit:tlg5026.msA.hmt:10.36|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.2063,0.1048,0.4163,0.0199|urn:cite2:hmt:msA.v1:126v
+urn:cts:greekLit:tlg5026.msA.hmt:10.37|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.2209,0.1077,0.6700,0.0316|urn:cite2:hmt:msA.v1:126v
 urn:cts:greekLit:tlg5026.msA.hmt:10.38|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.2152,0.1187,0.6727,0.0383|urn:cite2:hmt:msA.v1:126v
 urn:cts:greekLit:tlg5026.msA.hmt:10.39|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.2032,0.423,0.2282,0.0511|urn:cite2:hmt:msA.v1:126v
 urn:cts:greekLit:tlg5026.msA.hmt:10.40|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.2042,0.4636,0.2282,0.154|urn:cite2:hmt:msA.v1:126v
 urn:cts:greekLit:tlg5026.msA.hmt:10.41|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.1992,0.6101,0.2312,0.0609|urn:cite2:hmt:msA.v1:126v
+urn:cts:greekLit:tlg5026.msA.hmt:10.42|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.2135,0.6675,0.2675,0.0544|urn:cite2:hmt:msA.v1:126v
 urn:cts:greekLit:tlg5026.msA.hmt:10.43|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.2122,0.7017,0.6547,0.0398|urn:cite2:hmt:msA.v1:126v
 urn:cts:greekLit:tlg5026.msA.hmt:10.44|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.2082,0.7213,0.6677,0.0383|urn:cite2:hmt:msA.v1:126v
+urn:cts:greekLit:tlg5026.msA.hmt:10.45|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.2105,0.7389,0.6649,0.0418|urn:cite2:hmt:msA.v1:126v
 urn:cts:greekLit:tlg5026.msA.hmt:10.6000|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.2052,0.7633,0.6817,0.0398|urn:cite2:hmt:msA.v1:126v
 urn:cts:greekLit:tlg5026.msAim.hmt:10.46|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.4284,0.3411,0.0541,0.0263|urn:cite2:hmt:msA.v1:126v
 urn:cts:greekLit:tlg5026.msAim.hmt:10.47|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.4244,0.3929,0.0691,0.0391|urn:cite2:hmt:msA.v1:126v
@@ -92110,12 +92132,16 @@ urn:cts:greekLit:tlg5026.msAim.hmt:10.48|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@
 urn:cts:greekLit:tlg5026.msAim.hmt:10.49|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.4334,0.5064,0.0711,0.0195|urn:cite2:hmt:msA.v1:126v
 urn:cts:greekLit:tlg5026.msAim.hmt:10.50|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.4244,0.6048,0.0691,0.0301|urn:cite2:hmt:msA.v1:126v
 urn:cts:greekLit:tlg5026.msAim.hmt:10.51|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.4224,0.6356,0.0791,0.0195|urn:cite2:hmt:msA.v1:126v
+urn:cts:greekLit:tlg5026.msAim.hmt:10.52|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.4321,0.6645,0.1509,0.0371|urn:cite2:hmt:msA.v1:126v
 urn:cts:greekLit:tlg5026.msAint.hmt:10.54|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.8589,0.2074,0.0541,0.015|urn:cite2:hmt:msA.v1:126v
+urn:cts:greekLit:tlg5026.msAint.hmt:10.55|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.8942,0.5027,0.0121,0.0153|urn:cite2:hmt:msA.v1:126v
 urn:cts:greekLit:tlg5026.msAint.hmt:10.56|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.8709,0.6356,0.045,0.0436|urn:cite2:hmt:msA.v1:126v
 urn:cts:greekLit:tlg5026.msAint.hmt:10.57|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.8438,0.6777,0.0661,0.0143|urn:cite2:hmt:msA.v1:126v
 urn:cts:greekLit:tlg5026.msAil.hmt:10.58|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.5716,0.2329,0.1231,0.0105|urn:cite2:hmt:msA.v1:126v
+urn:cts:greekLit:tlg5026.msAil.hmt:10.59|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.8272,0.2332,0.0654,0.0096|urn:cite2:hmt:msA.v1:126v
 urn:cts:greekLit:tlg5026.msAil.hmt:10.60|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.8358,0.29,0.0761,0.015|urn:cite2:hmt:msA.v1:126v
 urn:cts:greekLit:tlg5026.msAil.hmt:10.61|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.8348,0.3095,0.04,0.015|urn:cite2:hmt:msA.v1:126v
+urn:cts:greekLit:tlg5026.msAil.hmt:10.62|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.7296,0.3854,0.0208,0.0081|urn:cite2:hmt:msA.v1:126v
 urn:cts:greekLit:tlg5026.msAil.hmt:10.63|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.5035,0.4425,0.1171,0.0135|urn:cite2:hmt:msA.v1:126v
 urn:cts:greekLit:tlg5026.msAil.hmt:10.64|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.8779,0.4959,0.016,0.0135|urn:cite2:hmt:msA.v1:126v
 urn:cts:greekLit:tlg5026.msAil.hmt:10.65|urn:cite2:hmt:vaimg.2017a:VA126VN_0629@0.5125,0.5394,0.0781,0.009|urn:cite2:hmt:msA.v1:126v
@@ -92135,6 +92161,7 @@ urn:cts:greekLit:tlg5026.msA.hmt:10.78|urn:cite2:hmt:vaimg.2017a:VA127RN_0299@0.
 urn:cts:greekLit:tlg5026.msA.hmt:10.79|urn:cite2:hmt:vaimg.2017a:VA127RN_0299@0.1421,0.7355,0.5065,0.0248|urn:cite2:hmt:msA.v1:127r
 urn:cts:greekLit:tlg5026.msA.hmt:10.80|urn:cite2:hmt:vaimg.2017a:VA127RN_0299@0.1491,0.7453,0.6396,0.0203|urn:cite2:hmt:msA.v1:127r
 urn:cts:greekLit:tlg5026.msA.hmt:10.81|urn:cite2:hmt:vaimg.2017a:VA127RN_0299@0.1512,0.7536,0.6517,0.0293|urn:cite2:hmt:msA.v1:127r
+urn:cts:greekLit:tlg5026.msA.hmt:10.82|urn:cite2:hmt:vaimg.2017a:VA127RN_0299@0.5257,0.2522,0.0556,0.0208|urn:cite2:hmt:msA.v1:127r
 urn:cts:greekLit:tlg5026.msAim.hmt:10.83|urn:cite2:hmt:vaimg.2017a:VA127RN_0299@0.5305,0.2765,0.0661,0.0158|urn:cite2:hmt:msA.v1:127r
 urn:cts:greekLit:tlg5026.msAim.hmt:10.84|urn:cite2:hmt:vaimg.2017a:VA127RN_0299@0.5405,0.2975,0.0551,0.0158|urn:cite2:hmt:msA.v1:127r
 urn:cts:greekLit:tlg5026.msAim.hmt:10.85|urn:cite2:hmt:vaimg.2017a:VA127RN_0299@0.3824,0.6882,0.1091,0.0218|urn:cite2:hmt:msA.v1:127r
@@ -92144,13 +92171,17 @@ urn:cts:greekLit:tlg5026.msAil.hmt:10.88|urn:cite2:hmt:vaimg.2017a:VA127RN_0299@
 urn:cts:greekLit:tlg5026.msAil.hmt:10.89|urn:cite2:hmt:vaimg.2017a:VA127RN_0299@0.3844,0.3043,0.0521,0.0113|urn:cite2:hmt:msA.v1:127r
 urn:cts:greekLit:tlg5026.msAil.hmt:10.90|urn:cite2:hmt:vaimg.2017a:VA127RN_0299@0.3744,0.4771,0.0581,0.0158|urn:cite2:hmt:msA.v1:127r
 urn:cts:greekLit:tlg5026.msAil.hmt:10.91|urn:cite2:hmt:vaimg.2017a:VA127RN_0299@0.2673,0.5116,0.1051,0.0143|urn:cite2:hmt:msA.v1:127r
+urn:cts:greekLit:tlg5026.msAil.hmt:10.92|urn:cite2:hmt:vaimg.2017a:VA127RN_0299@0.4334,0.5192,0.1162,0.0107|urn:cite2:hmt:msA.v1:127r
 urn:cts:greekLit:tlg5026.msAil.hmt:10.93|urn:cite2:hmt:vaimg.2017a:VA127RN_0299@0.4064,0.5552,0.1932,0.015|urn:cite2:hmt:msA.v1:127r
 urn:cts:greekLit:tlg5026.msAil.hmt:10.94|urn:cite2:hmt:vaimg.2017a:VA127RN_0299@0.2242,0.5868,0.1642,0.015|urn:cite2:hmt:msA.v1:127r
+urn:cts:greekLit:tlg5026.msAil.hmt:10.95|urn:cite2:hmt:vaimg.2017a:VA127RN_0299@0.3897,0.5940,0.0508,0.0119|urn:cite2:hmt:msA.v1:127r
 urn:cts:greekLit:tlg5026.msA.hmt:10.96|urn:cite2:hmt:vaimg.2017a:VA127VN_0630@0.2192,0.1142,0.6837,0.0353|urn:cite2:hmt:msA.v1:127v
 urn:cts:greekLit:tlg5026.msA.hmt:10.97|urn:cite2:hmt:vaimg.2017a:VA127VN_0630@0.2222,0.13,0.6837,0.0316|urn:cite2:hmt:msA.v1:127v
 urn:cts:greekLit:tlg5026.msA.hmt:10.98|urn:cite2:hmt:vaimg.2017a:VA127VN_0630@0.2252,0.1427,0.6837,0.0338|urn:cite2:hmt:msA.v1:127v
 urn:cts:greekLit:tlg5026.msA.hmt:10.99|urn:cite2:hmt:vaimg.2017a:VA127VN_0630@0.2162,0.5124,0.2282,0.0541|urn:cite2:hmt:msA.v1:127v
+urn:cts:greekLit:tlg5026.msA.hmt:10.100|urn:cite2:hmt:vaimg.2017a:VA127VN_0630@0.2164,0.5637,0.2284,0.0272|urn:cite2:hmt:msA.v1:127v
 urn:cts:greekLit:tlg5026.msA.hmt:10.101|urn:cite2:hmt:vaimg.2017a:VA127VN_0630@0.2142,0.583,0.2412,0.0541|urn:cite2:hmt:msA.v1:127v
+urn:cts:greekLit:tlg5026.msA.hmt:10.102|urn:cite2:hmt:vaimg.2017a:VA127VN_0630@0.2157,0.6317,0.2334,0.0295|urn:cite2:hmt:msA.v1:127v
 urn:cts:greekLit:tlg5026.msA.hmt:10.103|urn:cite2:hmt:vaimg.2017a:VA127VN_0630@0.2172,0.6551,0.2412,0.0661|urn:cite2:hmt:msA.v1:127v
 urn:cts:greekLit:tlg5026.msAim.hmt:10.104|urn:cite2:hmt:vaimg.2017a:VA127VN_0630@0.4364,0.2878,0.049,0.012|urn:cite2:hmt:msA.v1:127v
 urn:cts:greekLit:tlg5026.msAim.hmt:10.105|urn:cite2:hmt:vaimg.2017a:VA127VN_0630@0.4344,0.4808,0.049,0.0331|urn:cite2:hmt:msA.v1:127v
@@ -92160,12 +92191,15 @@ urn:cts:greekLit:tlg5026.msAil.hmt:10.108|urn:cite2:hmt:vaimg.2017a:VA127VN_0630
 urn:cts:greekLit:tlg5026.msAil.hmt:10.109|urn:cite2:hmt:vaimg.2017a:VA127VN_0630@0.6086,0.3516,0.049,0.0158|urn:cite2:hmt:msA.v1:127v
 urn:cts:greekLit:tlg5026.msAil.hmt:10.110|urn:cite2:hmt:vaimg.2017a:VA127VN_0630@0.5636,0.3711,0.049,0.0158|urn:cite2:hmt:msA.v1:127v
 urn:cts:greekLit:tlg5026.msAil.hmt:10.111|urn:cite2:hmt:vaimg.2017a:VA127VN_0630@0.7898,0.4598,0.0781,0.015|urn:cite2:hmt:msA.v1:127v
+urn:cts:greekLit:tlg5026.msAil.hmt:10.112|urn:cite2:hmt:vaimg.2017a:VA127VN_0630@0.7328,0.5396,0.0101,0.0066|urn:cite2:hmt:msA.v1:127v
 urn:cts:greekLit:tlg5026.msAil.hmt:10.113|urn:cite2:hmt:vaimg.2017a:VA127VN_0630@0.6196,0.5575,0.1882,0.0143|urn:cite2:hmt:msA.v1:127v
 urn:cts:greekLit:tlg5026.msAil.hmt:10.114|urn:cite2:hmt:vaimg.2017a:VA127VN_0630@0.5846,0.5988,0.1111,0.012|urn:cite2:hmt:msA.v1:127v
 urn:cts:greekLit:tlg5026.msAil.hmt:10.115|urn:cite2:hmt:vaimg.2017a:VA127VN_0630@0.5886,0.6364,0.1902,0.0143|urn:cite2:hmt:msA.v1:127v
 urn:cts:greekLit:tlg5026.msAil.hmt:10.116|urn:cite2:hmt:vaimg.2017a:VA127VN_0630@0.7778,0.6469,0.0581,0.0165|urn:cite2:hmt:msA.v1:127v
 urn:cts:greekLit:tlg5026.msAil.hmt:10.117|urn:cite2:hmt:vaimg.2017a:VA127VN_0630@0.5165,0.6747,0.1411,0.0165|urn:cite2:hmt:msA.v1:127v
 urn:cts:greekLit:tlg5026.msA.hmt:10.1000|urn:cite2:hmt:vaimg.2017a:VA128RN_0300@0.162,0.0999,0.632,0.0278|urn:cite2:hmt:msA.v1:128r
+urn:cts:greekLit:tlg5026.msA.hmt:10.1001|urn:cite2:hmt:vaimg.2017a:VA128RN_0300@0.1693,0.1183,0.6243,0.0143|urn:cite2:hmt:msA.v1:128r
+urn:cts:greekLit:tlg5026.msA.hmt:10.1002|urn:cite2:hmt:vaimg.2017a:VA128RN_0300@0.5915,0.3541,0.2008,0.0738|urn:cite2:hmt:msA.v1:128r
 urn:cts:greekLit:tlg5026.msA.hmt:10.1003|urn:cite2:hmt:vaimg.2017a:VA128RN_0300@0.573,0.4711,0.225,0.0503|urn:cite2:hmt:msA.v1:128r
 urn:cts:greekLit:tlg5026.msA.hmt:10.1005|urn:cite2:hmt:vaimg.2017a:VA128RN_0300@0.587,0.5162,0.213,0.0376|urn:cite2:hmt:msA.v1:128r
 urn:cts:greekLit:tlg5026.msA.hmt:10.1006|urn:cite2:hmt:vaimg.2017a:VA128RN_0300@0.601,0.553,0.197,0.0706|urn:cite2:hmt:msA.v1:128r
@@ -92178,31 +92212,62 @@ urn:cts:greekLit:tlg5026.msAint.hmt:10.1014|urn:cite2:hmt:vaimg.2017a:VA128RN_03
 urn:cts:greekLit:tlg5026.msAint.hmt:10.1015|urn:cite2:hmt:vaimg.2017a:VA128RN_0300@0.093,0.6469,0.061,0.0331|urn:cite2:hmt:msA.v1:128r
 urn:cts:greekLit:tlg5026.msAext.hmt:10.1010|urn:cite2:hmt:vaimg.2017a:VA128RN_0300@0.799,0.308,0.072,0.0218|urn:cite2:hmt:msA.v1:128r
 urn:cts:greekLit:tlg5026.msAext.hmt:10.1011|urn:cite2:hmt:vaimg.2017a:VA128RN_0300@0.848,0.5312,0.037,0.0218|urn:cite2:hmt:msA.v1:128r
+urn:cts:greekLit:tlg5026.msAint.hmt:10.1012|urn:cite2:hmt:vaimg.2017a:VA128RN_0300@0.1106,0.3853,0.0380,0.0108|urn:cite2:hmt:msA.v1:128r
+urn:cts:greekLit:tlg5026.msAim.hmt:10.1026|urn:cite2:hmt:vaimg.2017a:VA128RN_0300@0.5557,0.4776,0.0174,0.0365|urn:cite2:hmt:msA.v1:128r
 urn:cts:greekLit:tlg5026.msAil.hmt:10.1016|urn:cite2:hmt:vaimg.2017a:VA128RN_0300@0.426,0.2066,0.067,0.0105|urn:cite2:hmt:msA.v1:128r
 urn:cts:greekLit:tlg5026.msAil.hmt:10.1017|urn:cite2:hmt:vaimg.2017a:VA128RN_0300@0.202,0.2615,0.061,0.0098|urn:cite2:hmt:msA.v1:128r
 urn:cts:greekLit:tlg5026.msAil.hmt:10.5000|urn:cite2:hmt:vaimg.2017a:VA128RN_0300@0.398,0.2832,0.038,0.0098|urn:cite2:hmt:msA.v1:128r
 urn:cts:greekLit:tlg5026.msAil.hmt:10.1018|urn:cite2:hmt:vaimg.2017a:VA128RN_0300@0.195,0.299,0.075,0.0158|urn:cite2:hmt:msA.v1:128r
 urn:cts:greekLit:tlg5026.msAil.hmt:10.1019|urn:cite2:hmt:vaimg.2017a:VA128RN_0300@0.294,0.2983,0.075,0.0158|urn:cite2:hmt:msA.v1:128r
+urn:cts:greekLit:tlg5026.msAil.hmt:10.1020|urn:cite2:hmt:vaimg.2017a:VA128RN_0300@0.5557,0.4776,0.0174,0.0365|urn:cite2:hmt:msA.v1:128r
+urn:cts:greekLit:tlg5026.msAil.hmt:10.1021|urn:cite2:hmt:vaimg.2017a:VA128RN_0300@0.3852,0.4370,0.0427,0.0090|urn:cite2:hmt:msA.v1:128r
+urn:cts:greekLit:tlg5026.msAil.hmt:10.1022|urn:cite2:hmt:vaimg.2017a:VA128RN_0300@0.4084,0.4549,0.0454,0.0085|urn:cite2:hmt:msA.v1:128r
+urn:cts:greekLit:tlg5026.msAil.hmt:10.1023|urn:cite2:hmt:vaimg.2017a:VA128RN_0300@0.4972,0.4747,0.0591,0.0084|urn:cite2:hmt:msA.v1:128r
+urn:cts:greekLit:tlg5026.msAil.hmt:10.1024|urn:cite2:hmt:vaimg.2017a:VA128RN_0300@0.5097,0.5113,0.0606,0.0083|urn:cite2:hmt:msA.v1:128r
+urn:cts:greekLit:tlg5026.msAil.hmt:10.1025|urn:cite2:hmt:vaimg.2017a:VA128RN_0300@0.5249,0.5309,0.0552,0.0078|urn:cite2:hmt:msA.v1:128r
 urn:cts:greekLit:tlg5026.msA.hmt:10.1500|urn:cite2:hmt:vaimg.2017a:VA128VN_0631@0.224,0.1104,0.68,0.0383|urn:cite2:hmt:msA.v1:128v
 urn:cts:greekLit:tlg5026.msA.hmt:10.1501|urn:cite2:hmt:vaimg.2017a:VA128VN_0631@0.491,0.1255,0.413,0.0188|urn:cite2:hmt:msA.v1:128v
+urn:cts:greekLit:tlg5026.msA.hmt:10.1502|urn:cite2:hmt:vaimg.2017a:VA128VN_0631@0.2284,0.1419,0.6752,0.0479|urn:cite2:hmt:msA.v1:128v
 urn:cts:greekLit:tlg5026.msA.hmt:10.1503|urn:cite2:hmt:vaimg.2017a:VA128VN_0631@0.215,0.4335,0.24,0.0661|urn:cite2:hmt:msA.v1:128v
 urn:cts:greekLit:tlg5026.msA.hmt:10.1504|urn:cite2:hmt:vaimg.2017a:VA128VN_0631@0.2142,0.4906,0.2392,0.0398|urn:cite2:hmt:msA.v1:128v
+urn:cts:greekLit:tlg5026.msA.hmt:10.1505|urn:cite2:hmt:vaimg.2017a:VA128VN_0631@0.2177,0.5510,0.2287,0.0694|urn:cite2:hmt:msA.v1:128v
+urn:cts:greekLit:tlg5026.msA.hmt:10.1506|urn:cite2:hmt:vaimg.2017a:VA128VN_0631@0.2188,0.6154,0.2162,0.0657|urn:cite2:hmt:msA.v1:128v
+urn:cts:greekLit:tlg5026.msAim.hmt:10.1507|urn:cite2:hmt:vaimg.2017a:VA128VN_0631@0.4425,0.2483,0.0419,0.0364|urn:cite2:hmt:msA.v1:128v
+urn:cts:greekLit:tlg5026.msAim.hmt:10.1508|urn:cite2:hmt:vaimg.2017a:VA128VN_0631@0.4435,0.2863,0.0550,0.0186|urn:cite2:hmt:msA.v1:128v
+urn:cts:greekLit:tlg5026.msAim.hmt:10.1509|urn:cite2:hmt:vaimg.2017a:VA128VN_0631@0.4473,0.5115,0.0340,0.0161|urn:cite2:hmt:msA.v1:128v
 urn:cts:greekLit:tlg5026.msA.hmt:10.5003|urn:cite2:hmt:vaimg.2017a:VA128VN_0631@0.2152,0.5147,0.2392,0.0398|urn:cite2:hmt:msA.v1:128v
 urn:cts:greekLit:tlg5026.msAim.hmt:10.1511|urn:cite2:hmt:vaimg.2017a:VA128VN_0631@0.439,0.6078,0.057,0.0383|urn:cite2:hmt:msA.v1:128v
+urn:cts:greekLit:tlg5026.msAint.hmt:10.1512|urn:cite2:hmt:vaimg.2017a:VA128VN_0631@0.8583,0.3015,0.0492,0.0189|urn:cite2:hmt:msA.v1:128v
 urn:cts:greekLit:tlg5026.msAext.hmt:10.1513|urn:cite2:hmt:vaimg.2017a:VA128VN_0631@0.134,0.4989,0.042,0.0376|urn:cite2:hmt:msA.v1:128v
 urn:cts:greekLit:tlg5026.msAil.hmt:10.1514|urn:cite2:hmt:vaimg.2017a:VA128VN_0631@0.63,0.2442,0.037,0.0105|urn:cite2:hmt:msA.v1:128v
-urn:cts:greekLit:tlg5026.msAil.hmt:10.1515|urn:cite2:hmt:vaimg.2017a:VA128VN_0631@0.761,0.2404,0.037,0.0105|urn:cite2:hmt:msA.v1:128v
+urn:cts:greekLit:tlg5026.msAim.hmt:10.1515|urn:cite2:hmt:vaimg.2017a:VA128VN_0631@0.761,0.2404,0.037,0.0105|urn:cite2:hmt:msA.v1:128v
 urn:cts:greekLit:tlg5026.msAil.hmt:10.1516|urn:cite2:hmt:vaimg.2017a:VA128VN_0631@0.699,0.3516,0.104,0.012|urn:cite2:hmt:msA.v1:128v
 urn:cts:greekLit:tlg5026.msAil.hmt:10.1517|urn:cite2:hmt:vaimg.2017a:VA128VN_0631@0.816,0.3524,0.044,0.012|urn:cite2:hmt:msA.v1:128v
 urn:cts:greekLit:tlg5026.msAil.hmt:10.1518|urn:cite2:hmt:vaimg.2017a:VA128VN_0631@0.593,0.3696,0.066,0.015|urn:cite2:hmt:msA.v1:128v
 urn:cts:greekLit:tlg5026.msAil.hmt:10.1519|urn:cite2:hmt:vaimg.2017a:VA128VN_0631@0.675,0.3666,0.066,0.015|urn:cite2:hmt:msA.v1:128v
+urn:cts:greekLit:tlg5026.msAil.hmt:10.1520|urn:cite2:hmt:vaimg.2017a:VA128VN_0631@0.7654,0.5796,0.0437,0.0059|urn:cite2:hmt:msA.v1:128v
+urn:cts:greekLit:tlg5026.msA.hmt:10.1521|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.1646,0.0891,0.5148,0.0242|urn:cite2:hmt:msA.v1:129r
+urn:cts:greekLit:tlg5026.msA.hmt:10.1522|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.1842,0.1047,0.6204,0.0299|urn:cite2:hmt:msA.v1:129r
+urn:cts:greekLit:tlg5026.msA.hmt:10.1523|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.1789,0.1264,0.6189,0.0332|urn:cite2:hmt:msA.v1:129r
+urn:cts:greekLit:tlg5026.msA.hmt:10.1524|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.5907,0.3379,0.2110,0.0714|urn:cite2:hmt:msA.v1:129r
+urn:cts:greekLit:tlg5026.msA.hmt:10.1525|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.6051,0.4092,0.2173,0.0658|urn:cite2:hmt:msA.v1:129r
+urn:cts:greekLit:tlg5026.msA.hmt:10.1526|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.6089,0.4744,0.1957,0.0447|urn:cite2:hmt:msA.v1:129r
+urn:cts:greekLit:tlg5026.msA.hmt:10.1527|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.6065,0.5199,0.1932,0.0359|urn:cite2:hmt:msA.v1:129r
+urn:cts:greekLit:tlg5026.msA.hmt:10.1528|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.5987,0.5572,0.1975,0.0975|urn:cite2:hmt:msA.v1:129r
+urn:cts:greekLit:tlg5026.msA.hmt:10.1529|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.1511,0.6535,0.6399,0.0702|urn:cite2:hmt:msA.v1:129r
+urn:cts:greekLit:tlg5026.msA.hmt:10.1530|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.1516,0.7092,0.6268,0.0263|urn:cite2:hmt:msA.v1:129r
 urn:cts:greekLit:tlg5026.msA.hmt:10.1531|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.14,0.7318,0.664,0.0316|urn:cite2:hmt:msA.v1:129r
+urn:cts:greekLit:tlg5026.msAim.hmt:10.1532|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.5292,0.2902,0.0686,0.0140|urn:cite2:hmt:msA.v1:129r
 urn:cts:greekLit:tlg5026.msAim.hmt:10.1533|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.559,0.3982,0.054,0.0646|urn:cite2:hmt:msA.v1:129r
 urn:cts:greekLit:tlg5026.msAint.hmt:10.1534|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.085,0.3516,0.085,0.0796|urn:cite2:hmt:msA.v1:129r
+urn:cts:greekLit:tlg5026.msAint.hmt:10.1535|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.0948,0.4587,0.0548,0.0202|urn:cite2:hmt:msA.v1:129r
 urn:cts:greekLit:tlg5026.msAint.hmt:10.1536|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.071,0.5319,0.092,0.0248|urn:cite2:hmt:msA.v1:129r
 urn:cts:greekLit:tlg5026.msAint.hmt:10.1537|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.075,0.553,0.092,0.0278|urn:cite2:hmt:msA.v1:129r
-urn:cts:greekLit:tlg5026.msAil.hmt:10.1541|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.256,0.2968,0.07,0.0158|urn:cite2:hmt:msA.v1:129r
-urn:cts:greekLit:tlg5026.msAil.hmt:10.1543|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.339,0.3944,0.082,0.0158|urn:cite2:hmt:msA.v1:129r
+urn:cts:greekLit:tlg5026.msAil.hmt:10.1538|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.2808,0.2220,0.0701,0.0097|urn:cite2:hmt:msA.v1:129r
+urn:cts:greekLit:tlg5026.msAil.hmt:10.1539|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.4112,0.2466,0.0567,0.0080|urn:cite2:hmt:msA.v1:129r
+urn:cts:greekLit:tlg5026.msAil.hmt:10.1540|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.2236,0.2615,0.0147,0.0068|urn:cite2:hmt:msA.v1:129r
+urn:cts:greekLit:tlg5026.msAil.hmt:10.1541|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.2186,0.3761,0.0505,0.0060|urn:cite2:hmt:msA.v1:129r
+urn:cts:greekLit:tlg5026.msAil.hmt:10.1542|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.2186,0.3761,0.0505,0.0060|urn:cite2:hmt:msA.v1:129r
 urn:cts:greekLit:tlg5026.msAil.hmt:10.1544|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.512,0.3967,0.046,0.0158|urn:cite2:hmt:msA.v1:129r
 urn:cts:greekLit:tlg5026.msAil.hmt:10.1545|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.424,0.5139,0.119,0.0165|urn:cite2:hmt:msA.v1:129r
 urn:cts:greekLit:tlg5026.msAil.hmt:10.1546|urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.476,0.6431,0.089,0.0165|urn:cite2:hmt:msA.v1:129r
@@ -102883,12 +102948,6 @@ urn:cite2:hmt:e3bifolio.v1.urn:|URN|Cite2Urn|
 urn:cite2:hmt:e3bifolio.v1.caption:|Caption|String|
 urn:cite2:hmt:e3bifolio.v1.rights:|Rights|String|
 
-#!citeproperties
-Property|Label|Type|Authority list
-urn:cite2:hmt:e3img.2017a.urn:|URN|Cite2Urn|
-urn:cite2:hmt:e3img.2017a.caption:|Caption|String|
-urn:cite2:hmt:e3img.2017a.rights:|Rights|String|
-
 
 #!citedata
 urn|caption|rights
@@ -103118,6 +103177,21 @@ urn:cite2:hmt:e3bifolio.v1:E3_236v_237r|Image of MS Upsilon 1.1, bifolio contain
 urn:cite2:hmt:e3bifolio.v1:E3_237v_238r|Image of MS Upsilon 1.1, bifolio containing 237v and 238r|©2019, Center for Hellenic Studies. Originals and derivatives are licensed under the Creative Commons Attribution-Noncommercial-Share Alike 3.0 License.
 urn:cite2:hmt:e3bifolio.v1:E3_238v_239r|Image of MS Upsilon 1.1, bifolio containing 238v and 239r|©2019, Center for Hellenic Studies. Originals and derivatives are licensed under the Creative Commons Attribution-Noncommercial-Share Alike 3.0 License.
 urn:cite2:hmt:e3bifolio.v1:E3_239v_240r|Image of MS Upsilon 1.1, bifolio containing 239v and 240r|©2019, Center for Hellenic Studies. Originals and derivatives are licensed under the Creative Commons Attribution-Noncommercial-Share Alike 3.0 License.
+
+#!citecollections
+URN|Description|Labelling property|Ordering property|License
+urn:cite2:hmt:e3img.2017a:|Images of the Upsilon 1.1 manuscript (individual folios) from the Homer Multitext project|urn:cite2:hmt:e3img.2017a.caption:||CC-attribution-share-alike
+
+
+#!citeproperties
+Property|Label|Type|Authority list
+urn:cite2:hmt:e3img.2017a.urn:|URN|Cite2Urn|
+urn:cite2:hmt:e3img.2017a.caption:|Caption|String|
+urn:cite2:hmt:e3img.2017a.rights:|Rights|String|
+
+#!citedata
+urn|caption|rights
+urn:cite2:hmt:e3img.2017a:E3_001r|Escorial, codex Υ 1.1, folio 1 recto.|Creative Commons Attribution-Noncommercial-Share Alike 3.0 License.
 
 #!datamodels
 Collection|Model|Label|Description
@@ -120042,10 +120116,6 @@ urn:cite2:hmt:persnameindex.v1:all|urn:cite2:cite:datamodels.v1:namedentityindex
 urn|urn:cite2:hmt:persnameindex.v1:all
 label|Index of text passages to occurrences of personal names
 passage|name|type
-urn:cts:greekLit:tlg7000.tlg001.msA:9.387.title@Ἀδριανοῦ|urn:cite2:hmt:pers.v1:pers814|person
-urn:cts:greekLit:tlg7000.tlg001.msA:9.387.title@Ἔκτορος|urn:cite2:hmt:pers.v1:pers172|person
-urn:cts:greekLit:tlg7000.tlg001.msA:9.387.1@Ἕκτορ|urn:cite2:hmt:pers.v1:pers172|person
-urn:cts:greekLit:tlg7000.tlg001.msA:9.387.5@Ἀχιλλεῖ|urn:cite2:hmt:pers.v1:pers1|person
 urn:cts:greekLit:tlg7000.tlg001.msA:9.385.1@Χρύσου|urn:cite2:hmt:pers.v1:pers44|person
 urn:cts:greekLit:tlg7000.tlg001.msA:9.385.3@Ἑλένης|urn:cite2:hmt:pers.v1:pers94|person
 urn:cts:greekLit:tlg7000.tlg001.msA:9.385.4@Άρεος|urn:cite2:hmt:pers.v1:pers83|person
@@ -120077,6 +120147,10 @@ urn:cts:greekLit:tlg7000.tlg001.msA:9.385.22@Ἀχιλλεύς|urn:cite2:hmt:per
 urn:cts:greekLit:tlg7000.tlg001.msA:9.385.23@Ἀχιλλεύς|urn:cite2:hmt:pers.v1:pers1|person
 urn:cts:greekLit:tlg7000.tlg001.msA:9.385.24@Πριάμῳ|urn:cite2:hmt:pers.v1:pers145|person
 urn:cts:greekLit:tlg7000.tlg001.msA:9.385.24@Ἀχιλλεύς|urn:cite2:hmt:pers.v1:pers1|person
+urn:cts:greekLit:tlg7000.tlg001.msA:9.387.title@Ἀδριανοῦ|urn:cite2:hmt:pers.v1:pers814|person
+urn:cts:greekLit:tlg7000.tlg001.msA:9.387.title@Ἔκτορος|urn:cite2:hmt:pers.v1:pers172|person
+urn:cts:greekLit:tlg7000.tlg001.msA:9.387.1@Ἕκτορ|urn:cite2:hmt:pers.v1:pers172|person
+urn:cts:greekLit:tlg7000.tlg001.msA:9.387.5@Ἀχιλλεῖ|urn:cite2:hmt:pers.v1:pers1|person
 urn:cts:greekLit:tlg0012.tlg001.msA:1.1@Πηληϊάδεω Ἀχιλῆος|urn:cite2:hmt:pers.v1:pers1|person
 urn:cts:greekLit:tlg0012.tlg001.msA:1.5@Διὸς|urn:cite2:hmt:pers.v1:pers8|person
 urn:cts:greekLit:tlg0012.tlg001.msA:1.7@Ἀτρείδης|urn:cite2:hmt:pers.v1:pers22|person
