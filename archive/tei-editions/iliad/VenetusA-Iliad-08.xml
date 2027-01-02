@@ -5,10 +5,7 @@
 	<teiHeader>
 		<fileDesc>
 			<titleStmt>
-				<title>Iliad 9 (A)</title>
-				<author>Homer</author>
-				<sponsor>The Homer Multitext</sponsor>
-				<editor>C. Dué and Mary Ebbott, Editors in Chief</editor>
+				<title>Iliad 9</title>
 			</titleStmt>
 			<publicationStmt>
 				<p>Copyright 2010, The Center for Hellenic Studies of Harvard University</p>
@@ -27,7 +24,7 @@
 		<body xml:lang="grc">
 
 			<div n="8" type="book">
-				<head n="title">ἰλιάδος Θ</head>
+				<head n="title">ἰλιάδος <rs type="label">Θ</rs></head>
 				<l n="1"><persName n="urn:cite2:hmt:pers.v1:pers286">Ἠὼς</persName> μὲν κροκόπεπλος
 					ἐκίδνατο πᾶσαν ἐπ' αῖαν, </l>
 				<l n="2"><persName n="urn:cite2:hmt:pers.v1:pers8">Ζεὺς</persName> δὲ, θεῶν ἀγορὴν

@@ -5,10 +5,7 @@
     <teiHeader>
         <fileDesc>
 			<titleStmt>
-				<title>Iliad 9 (A)</title>
-				<author>Homer</author>
-				<sponsor>The Homer Multitext</sponsor>
-				<editor>C. Dué and Mary Ebbott, Editors in Chief</editor>
+				<title>Iliad 9</title>
 			</titleStmt>
 			<publicationStmt>
 				<p>Copyright 2010, The Center for Hellenic Studies of Harvard University</p>
@@ -29,8 +26,8 @@
 
 
             <div n="9">
-                <head n="title">ΙΛΙΑΔΟΣ Ι</head>
                 
+                <head n="title">ἰλιάδος <rs type="label">Ι</rs></head>
 
                 <l n="1">Ὡς οἱ μὲν <rs type="ethnic" n="urn:cite2:hmt:place.r1:place15">Τρῶες</rs> φυλακὰς ἔχον: αὐτὰρ
                         <rs type="ethnic" n="urn:cite2:hmt:place.r1:place96">Ἀχαιοὺς</rs> </l>
