@@ -2,6 +2,8 @@
 
 ## Notes on published releases of HMT archival data
 
+
+- **2027b**: Indexes subscriptions to books in the Venetus A.
 - **2027a**: Individually cataloged texts from Greek Anthology; corrections to data for Venetus A.
 - **2026p**: Adds data set for Venetus A annotations on Catalog of Ships.
 - **2026o**: Adds data set for Venetus A quire analysis.

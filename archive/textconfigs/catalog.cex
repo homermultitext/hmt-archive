@@ -1,19 +1,18 @@
 #!ctscatalog
 urn|citationScheme|groupName|workTitle|versionLabel|exemplarLabel|online|language
+
+// Iliads
 urn:cts:greekLit:tlg0012.tlg001.msA:|book,line|Homeric poetry|Iliad|Venetus A (Marciana 454 = 822)||true|grc
 urn:cts:greekLit:tlg0012.tlg001.msB:|book,line|Homeric poetry|Iliad|Venetus B (Marciana 453 = 821)||true|grc
 urn:cts:greekLit:tlg0012.tlg001.e3:|book,line|Homeric poetry|Iliad|Escorial, Upsilon 1.1||true|grc
 
-
-// Indexed but no online edition yet:
+// Iliads indexed but no online edition yet:
 urn:cts:greekLit:tlg0012.tlg001.e4:|book,line|Homeric poetry|Iliad|Escorial, Ω 1.12||false|grc
 urn:cts:greekLit:tlg0012.tlg001.u4:|book,line|Homeric poetry|Iliad|Marciana 841||false|grc
 urn:cts:greekLit:tlg0012.tlg001.gen4:|book,line|Homeric poetry|Iliad|Geneva 44||false|grc
 urn:cts:greekLit:tlg0012.tlg001.laur32_3:|book,line|Homeric poetry|Iliad|Laurentian Library 32.3||false|grc
 
-
-
-// Non-Iliadic texts
+// Greek Anthology
 urn:cts:greekLit:tlg7000.tlg001.msA:9.385|book, poem, line|The Greek Anthology|Summary of Iliad attributed to Stephanus of Byzantium|Venetus A manuscript||true|grc
 urn:cts:greekLit:tlg7000.tlg001.msA:9.387|book, poem, line|The Greek Anthology|Ode to Hector's Grave, by Hadrian|Venetus A manuscript||true|grc
 
@@ -25,7 +24,7 @@ urn:cts:greekLit:tlg5026.msAextra.hmt:|book,scholion,part|Iliadic scholia|Scholi
 urn:cts:greekLit:tlg5026.msAil.hmt:|book,scholion,part|Iliadic scholia|Interlinear scholia of the Venetus A manuscript|HMT project edition||true|grc
 urn:cts:greekLit:tlg5026.msAim.hmt:|book,scholion,part|Iliadic scholia|Intermarginal scholia of the Venetus A manuscript|HMT project edition||true|grc
 
-urn:cts:greekLit:tlg5026.msAmeta.hmt:|book,scholion,part|Iliadic scholia|Scholia of the Venetus A manuscript with meta-comments|HMT project edition||true|grc
+urn:cts:greekLit:tlg5026.msAmeta.hmt:|book,scholion,part|Iliadic scholia|Meta comments in scholia of the Venetus A manuscript|HMT project edition||true|grc
 
 // Scholia: other MSS
 urn:cts:greekLit:tlg5026.msB.hmt:|book,scholion,part|Iliadic scholia|Scholia of the Venetus B manuscript|HMT project edition||true|grc

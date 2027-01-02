@@ -2,9 +2,26 @@
 urn|urn:cite2:hmt:dse.v1:vametsums
 label|Collection of DSE records for book subscriptions in the Greek Anthology in the Venetus A MS
 passage|imageroi|surface
-
-
 urn:cts:greekLit:tlg5026.msAmeta.hmt:1.subscription|urn:cite2:hmt:vaimg.2017a:VA024RN_0025@0.1338,0.3929,0.4231,0.0419|urn:cite2:hmt:msA.v1:24r
 urn:cts:greekLit:tlg5026.msAmeta.hmt:2.subscription|urn:cite2:hmt:vaimg.2017a:VA041VN_0543@0.4530,0.4706,0.3933,0.1212|urn:cite2:hmt:msA.v1:41v
 urn:cts:greekLit:tlg5026.msAmeta.hmt:3.subscription|urn:cite2:hmt:vaimg.2017a:VA051RN_0052@0.1287,0.4097,0.4205,0.1139|urn:cite2:hmt:msA.v1:51r
 urn:cts:greekLit:tlg5026.msAmeta.hmt:4.subscription|urn:cite2:hmt:vaimg.2017a:VA062RN_0063@0.1614,0.3803,0.4504,0.1491|urn:cite2:hmt:msA.v1:62r
+urn:cts:greekLit:tlg5026.msAmeta.hmt:5.subscription|urn:cite2:hmt:vaimg.2017a:VA080RN_0081@0.1243,0.6412,0.4785,0.1001|urn:cite2:hmt:msA.v1:80r
+urn:cts:greekLit:tlg5026.msAmeta.hmt:6.subscription|urn:cite2:hmt:vaimg.2017a:VA090VN_0593@0.4439,0.7055,0.4605,0.0775|urn:cite2:hmt:msA.v1:90v
+urn:cts:greekLit:tlg5026.msAmeta.hmt:7.subscription|urn:cite2:hmt:vaimg.2017a:VA100VN_0603@0.4342,0.2815,0.4667,0.1478|urn:cite2:hmt:msA.v1:100v
+urn:cts:greekLit:tlg5026.msAmeta.hmt:8.subscription|urn:cite2:hmt:vaimg.2017a:VA111VN_0614@0.4529,0.3981,0.3576,0.1194|urn:cite2:hmt:msA.v1:111v
+urn:cts:greekLit:tlg5026.msAmeta.hmt:9.subscription|urn:cite2:hmt:vaimg.2017a:VA125VN_0628@0.4707,0.7011,0.4279,0.0976|urn:cite2:hmt:msA.v1:125v
+urn:cts:greekLit:tlg5026.msAmeta.hmt:10.subscription|urn:cite2:hmt:vaimg.2017a:VA137RN_0309@0.1559,0.7142,0.3932,0.0775|urn:cite2:hmt:msA.v1:137r
+urn:cts:greekLit:tlg5026.msAmeta.hmt:11.subscription|urn:cite2:hmt:vaimg.2017a:VA154RN_0326@0.1437,0.5992,0.4050,0.0700|urn:cite2:hmt:msA.v1:154r
+urn:cts:greekLit:tlg5026.msAmeta.hmt:12.subscription|urn:cite2:hmt:vaimg.2017a:VA163VN_0665@0.4622,0.5813,0.4575,0.0986|urn:cite2:hmt:msA.v1:163v
+urn:cts:greekLit:tlg5026.msAmeta.hmt:13.subscription|urn:cite2:hmt:vaimg.2017a:VA180RN_0351@0.1414,0.6812,0.4561,0.0856|urn:cite2:hmt:msA.v1:180r
+urn:cts:greekLit:tlg5026.msAmeta.hmt:14.subscription|urn:cite2:hmt:vaimg.2017a:VA190VN_0692@0.4831,0.5838,0.3913,0.1317|urn:cite2:hmt:msA.v1:190v
+urn:cts:greekLit:tlg5026.msAmeta.hmt:15.subscription|urn:cite2:hmt:vaimg.2017a:VA205VN_0707@0.4861,0.6141,0.4683,0.0896|urn:cite2:hmt:msA.v1:205v
+urn:cts:greekLit:tlg5026.msAmeta.hmt:16.subscription|urn:cite2:hmt:vaimg.2017a:VA223RN_0394@0.1636,0.4382,0.4707,0.1086|urn:cite2:hmt:msA.v1:223r
+// 17 ends on a Bessarion folio
+urn:cts:greekLit:tlg5026.msAmeta.hmt:18.subscription|urn:cite2:hmt:vaimg.2017a:VA251RN_0422@0.1740,0.4500,0.4725,0.0842|urn:cite2:hmt:msA.v1:251r
+urn:cts:greekLit:tlg5026.msAmeta.hmt:19.subscription|urn:cite2:hmt:vaimg.2017a:VA259VN_0761@0.4622,0.6608,0.4619,0.0729|urn:cite2:hmt:msA.v1:259v
+urn:cts:greekLit:tlg5026.msAmeta.hmt:20.subscription|urn:cite2:hmt:vaimg.2017a:VA269VN_0771@0.4656,0.6623,0.4577,0.0602|urn:cite2:hmt:msA.v1:269v
+urn:cts:greekLit:tlg5026.msAmeta.hmt:21.subscription|urn:cite2:hmt:vaimg.2017a:VA282RN_0452@0.1652,0.3446,0.4514,0.1765|urn:cite2:hmt:msA.v1:282r
+urn:cts:greekLit:tlg5026.msAmeta.hmt:22.subscription|urn:cite2:hmt:vaimg.2017a:VA292VN_0794@0.4608,0.3470,0.4098,0.1495|urn:cite2:hmt:msA.v1:292v
+urn:cts:greekLit:tlg5026.msAmeta.hmt:23.subscription|urn:cite2:hmt:vaimg.2017a:VA310VN_0812@0.4263,0.4835,0.4168,0.1245|urn:cite2:hmt:msA.v1:310v
