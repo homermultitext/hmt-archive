@@ -4,13 +4,9 @@
 	<teiHeader>
 		<fileDesc>
 			<titleStmt>
-				<title>Iliad 1 (A)</title>
-				<author>Homer</author>
-				<sponsor>The Homer Multitext</sponsor>
-				<editor>C. Dué and Mary Ebbott, Editors in Chief</editor>
+				<title>Iliad 5</title>
 			</titleStmt>
 			<publicationStmt>
-				<p>Unpublihsed version in progress</p>
 				<p>Licensed under the Creative Commons, Non-Commercial, Attribution, Share-alike
 					license: http://creativecommons.org/licenses/by-nc-sa/2.0/</p>
 			</publicationStmt>
@@ -31,8 +27,7 @@
 	<text>
 		<body xml:lang="grc">
 			<div n="5">
-				<head n="title">ἰλίαδος <num value="5">ε</num></head>
-
+			<head n="title">ἰλιάδος <rs type="label">Ε</rs></head>
 				<l n="1">Ἔνθ'. αῦ <persName n="urn:cite2:hmt:pers.v1:pers215">Τυδείδῃ
 						Διομήδηϊ̆</persName>
 					<persName n="urn:cite2:hmt:pers.v1:pers67">Παλλὰς Ἀθήνη</persName>

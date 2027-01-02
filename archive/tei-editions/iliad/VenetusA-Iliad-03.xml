@@ -4,10 +4,7 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>Iliad 3 (A)</title>
-                <author>Homer</author>
-                <sponsor>The Homer Multitext</sponsor>
-                <editor>C. Dué and Mary Ebbott, Editors in Chief</editor>
+                <title>Iliad 3</title>
                 <editor>Melissa Browne</editor>
                 <editor>Francis Hartel</editor>
                 <editor>Neel Smith</editor>
@@ -35,7 +32,7 @@
     <text>
         <body xml:lang="grc">
             <div n="3">
-                <head n="title">ΙΛΙΑΔΟΣ Γ</head>
+                <head n="title">ἰλιάδος <rs type="label">Γ</rs></head>
                 <l n="1">Αὐτὰρ ἐπεὶ κόσμηθεν ἅμ' ἡγεμόνεσσιν ἕκαστοι, </l>
                 <l n="2"><rs type="ethnic" n="urn:cite2:hmt:place.r1:place6">Τρῶες</rs> μὲν κλαγγῇ ἐνοπῇ
                     τ' ἴ+σαν ὄρνιθες ὣς :</l>

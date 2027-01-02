@@ -4,10 +4,8 @@
 	<teiHeader>
 		<fileDesc>
 			<titleStmt>
-				<title>Iliad 1 (A)</title>
-				<author>Homer</author>
-				<sponsor>The Homer Multitext</sponsor>
-				<editor>C. Dué and Mary Ebbott, Editors in Chief</editor>
+				<title>5</title>
+				
 				<editor>Thomas Arralde</editor>
 				<editor>Stephanie Lindeborg</editor>
 				<editor>Christine Roughan</editor>
@@ -35,7 +33,7 @@
 	<text>
 		<body xml:lang="grc">
 			<div n="1">
-				<head n="title">ἰλιάδος ἄλφα</head>
+				<head n="title">ἰλιάδος  ἀλφα</head>
 				<l n="1">Μῆνιν ἄειδε θεὰ <persName n="urn:cite2:hmt:pers.v1:pers1">Πηληϊάδεω
 						Ἀχιλῆος</persName>
 				</l>

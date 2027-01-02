@@ -5,13 +5,9 @@
     <teiHeader >
         <fileDesc >
             <titleStmt>
-				<title>Iliad 1 (A)</title>
-				<author>Homer</author>
-				<sponsor>The Homer Multitext</sponsor>
-				<editor>C. Dué and Mary Ebbott, Editors in Chief</editor>
+				<title>Iliad 6</title>
 			</titleStmt>
 			<publicationStmt>
-				<p>Unpublihsed version in progress</p>
 				<p>Licensed under the Creative Commons, Non-Commercial, Attribution, Share-alike
 					license: http://creativecommons.org/licenses/by-nc-sa/2.0/</p>
 			</publicationStmt>
@@ -26,6 +22,7 @@
     <text >
         <body  xml:lang='grc'>
             <div  n='6'>
+                <head n="title">ἰλιάδος <rs type="label">Ζ</rs></head>
                 <l n="1"><rs type="ethnic" n="urn:cite2:hmt:place.r1:place6">Τρώων</rs> δ' οἰώθη καὶ <rs type="ethnic" n="urn:cite2:hmt:place.r1:place96">Ἀχαιῶν</rs> φύλοπις αἰνή:</l>
                 <l n="2">πολλὰ δ' ὰρ ἔνθα καὶ ἔνθ' ἴ+θυσε μάχη πεδίοιο</l>
                 <l n="3">ἀλλήλων ἰ+θυνομένων χαλκήρεα δοῦρα </l>

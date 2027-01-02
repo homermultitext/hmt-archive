@@ -4,7 +4,7 @@
 	<teiHeader>
 		<fileDesc>
 			<titleStmt>
-				<title>Iliad 2 (A)</title>
+				<title>Iliad 2</title>
 				<author>Homer</author>
 				<sponsor>The Homer Multitext</sponsor>
 				<editor>C. Dué and Mary Ebbott, Editors in Chief</editor>
@@ -32,7 +32,7 @@
 		<body xml:lang="grc">
 
 			<div n="2">
-				<head n="title">ἰλιάδος <num value="2">β</num></head>
+				<head n="title">ἰλιάδος <rs type="label">β</rs></head>
 				<l n="1">Ἄλλοι μέν ῥα θεοί τε καὶ ἀνέρες ἱπποκορυσταὶ </l>
 				<l n="2">εὗδον παννύχιοι: <persName n="urn:cite2:hmt:pers.v1:pers8">Δία</persName> δ'
 					οὐκ έχε, νήδυμος ὕπνος: </l>

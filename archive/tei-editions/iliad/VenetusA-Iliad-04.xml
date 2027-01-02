@@ -5,10 +5,7 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>Iliad 4 (A)</title>
-                <author>Homer</author>
-                <sponsor>The Homer Multitext</sponsor>
-                <editor>C. Dué and Mary Ebbott, Editors in Chief</editor>
+                <title>Iliad 4</title>
                 <editor>Melissa Browne</editor>
                 <editor>Francis Hartel</editor>
                 <editor>Neel Smith</editor>
@@ -35,6 +32,7 @@
     <text>
         <body xml:lang="grc">
             <div n="4">
+                <head n="title">ἰλιάδος <rs type="label">Δ</rs></head>
                 <l n="1">Οἱ δὲ θεοὶ παρ <persName n="urn:cite2:hmt:pers.v1:pers8">Ζηνὶ</persName> καθήμενοι ἠγορόωντο </l>
                 <l n="2">χρυσέῳ ἐν δαπέδῳ: μετα δέ σφισι πότνια <persName n="urn:cite2:hmt:pers.v1:pers181">Ἥβη</persName>
                 </l>
