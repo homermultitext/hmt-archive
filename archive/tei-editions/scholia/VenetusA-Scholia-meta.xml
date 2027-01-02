@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model  href="https://vault.tei-c.org/P5/current/xml/tei/custom/schema/relaxng/tei_all.rng" schematypens="http://relaxng.org/ns/structure/1.0" type="application/xml"?>
+
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Scholia of the Venetus A with metacomments </title>
+                
+            </titleStmt>
+            <publicationStmt>
+                <p>Unpublished</p>
+            </publicationStmt>
+            <sourceDesc>
+                <p>Transcribed from Venetus A MS</p>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <group n="4">
+            <text n="msAmeta">
+            <div n="subscription" type="scholion">
+                                    <div n="lemma">
+                                          <p/>
+                                    </div>
+                                    <div n="ref">
+                                          <p>urn:cts:greekLit:tlg0012.tlg001.msA:4</p>
+                                    </div>
+                                    <div n="comment">
+                                          <p> ‡ παράκειται τὰ <persName n="urn:cite2:hmt:pers.v1:pers163"
+                                                  >Ἀριστονίκου</persName>
+                                                <title>σημεῖα</title> καὶ τὰ <persName n="urn:cite2:hmt:pers.v1:pers175"
+                                                  >Διδύμου</persName>
+                                                <title>περι τῆς <persName n="urn:cite2:hmt:pers.v1:pers16"
+                                                  >Ἀρισταρχείου</persName> διορθώσεως</title>: τινὰ
+                                                δὲ καὶ ἐκ τῆς <title>Ἰλιακῆς <choice>
+                                                  <abbr>προσωδ</abbr>
+                                                  <expan>προσῳδίας</expan>
+                                                  </choice></title>
+                                                <persName n="urn:cite2:hmt:pers.v1:pers75">Ἡρωδιανοῦ</persName> καὶ τοῦ
+                                                  <persName n="urn:cite2:hmt:pers.v1:pers76">Νικάνορος</persName>
+                                                <title>περι Ὁμηρικῆς στιγμῆς</title> ⁑</p>
+                                    </div>
+
+                              </div>
+            </text>
+        </group>
+    </text>
+    </TEI>
